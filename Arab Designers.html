@@ -1,0 +1,755 @@
+<!doctype html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Arab Designers</title>
+<meta name="description" content="Arab Designers is a community platform where Arab designers and developers share work, find roles and grow together.">
+<meta name="theme-color" content="#1752D2">
+<meta property="og:type" content="website"><meta property="og:site_name" content="Arab Designers"><meta property="og:title" content="Arab Designers"><meta property="og:description" content="Share work, find roles and grow together with Arab designers and developers.">
+<meta name="twitter:card" content="summary"><meta name="twitter:title" content="Arab Designers"><meta name="twitter:description" content="Share work, find roles and grow together with Arab designers and developers.">
+<link rel="icon" href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAJAAAACQCAIAAABoJHXvAAAhVUlEQVR42u19eXSUx5Xvrapv6017i01iMyBACCEJCYx3x5OXM3EW+8yMM3acBIyfsTF4wfGSSRxn4rHPJLYBgSF2XsaeM0vimUlexmfGL17iJXYAW0hIILSwCZAMUrd2qbu/ter9Ua2m0fr1ooVJ19EfLOqv66tf3Xt/d6lbqKL8PKTGlTNwaglSgKVGCrDUSAGWAiw1UoClRgqwFGCpMaVDAECx/D5LLdlUDZSSsJRKTI0UYKmRAiwFWGqkAEuNFGApwGagq4KAEEAoll++wreocCWCxBFiDHSdaRqTZSRJiLEJPmUYTFWZJCFZRpEnMJYCbDJBAgBdZ7oOACAIkJcnrr9aPnXSqKnRnE5E6RhqBEMwyIqK5KIi6dAhtbXVUFVAiEkSkiSEUBi5KwI8YabjhAEBGAYYBjNNhjGaO5csWSqWrFFKyuRFC8XMTPx/fxOoqlLHibEhBLrOvnCLc+NGT18fPX/OqDmi1dRoJ08Yn39uWhYTBCSKSBSBATA6o5FDFeWtsfw+m0q0DINpGgCwrCySlycUF8tr18qrVsmzZpPIr1kWfN5m3nlnu6YxQkZfa/6Pv/hF7spCmVz6KPj9VkOD/tmnam2t1tpqdndbAEiWQRDRDAiaoitJwhAC04S5c4U1a+TycmXFCumqJSIe4guUAmNhPUkI5M8XFi8Wjx7VBGEUS8aBX7hQXL5CIgS42uQf93rJDTc4brjBQSmcOW00NOpVVWpdrXbhgiUIM1TO8IwFTFVpSan842ezv/o119JlIsZAaRgqjIEQwBgQAkoBISgpkTSNjcoAMQZVZWtKJFFE/LORjzMWfibGsGSp+NWvun784+z16xU1RPFMJZMzdF6MgSThw4e1vj5qWWGx4Gs9jMRzOVhdLCsyotboj8IY1qxRuGgO2xb8mfy/LAsCAfrpZ5ok4xlrxmauVyJK0NFuHT+uR1udUQUIAIqK5KxsbJrD4eSqNSuLFBVJ/K/jDEKgscm4eMEURUgBFrOECQQFAvTYMS0iRmMpTwDIzSVLlkiGwUYCZhhs/nxh4UIxgu5Y3wgA9ce0gQFKhBkNGIrxJ/mu1aiDUiZJqK5W43t/3N8EACgtkzVtFMB0nZWWKtzajS9eAHC0ThMExGhCM08qURz+Mz0ShjH3qybY8pKEGpv0ri46vpDxUVamuN3Isi5bTcZAFFHZWnn8J/D/Ghig9cf18YMmXMfqOpsuVjINX0sIBIMsP1/MySGh0JhvzhgIAvT1hrXiOPLBn1BYKOXnC7p+ScgwBk1j8/KE1atlO/qw4bje0zUeoecPzMrCixaLwSAj+E8AMEIgEGDz5pH9P/P+9IVslxtp2piYYQyhEKut1SZ8LKXgcKCCAtk0L/t304SlS8TMTMzZ//iAHanVAkE2lvrFGHSdEQLPPZ/9yqu5ixaJgwE2vq6+4gHjsjV7tlC5J3fOHKGoSN67N9fjwWNhxhXa8XrdojBWFCN6rF8vW9YlCUMILIuVlysTrwIBxuD4cZ07Z2PpcEVBlZW5a9cqOdmkstK7cIEQmBzMEBIQItMMGEdr1izy8j7vkiWiZYFlQUmJvHOX1+XCPLA0Um4UBTU16Z1+y85XFBZK6ek4Ysa42BWvkSZkpAjA57OOHdUcDjxS93LZEkX00kveDdco3C+cv0DYtz934UJhcDCJmCGEBIwlhMRpljCOltdL9uwNo0UIEAKmCaWl8u5Kb1oaUdVR3pwQ6O+nn32qjm/GeMR9/gJx0WJRVRn3iFWVLVwoLlo0gQfGRerYMa2nh46cAJcthwPv3OVdt17hM8cYLAvy8oW9e3Pz84VAgCaOGUIEIQkhAQCPE7PFU4nW/p/lLlsm8XcOhzIFsCwoLZV37c7xeLA6goNwR+rwYXX8ReesXZbRyhWSZbIhA8aWFUgjqeOogFUf1kxz+Ldfkq2dOevXK6Z5aeaEgGVB/nzhZ6/kzp8vJqYbMUIiQiKy4S5MOmCcOGRnkb0v50ZkaxiclgVr1siVld6MTDLMnnFy39xscD45oQddsU7BBEX0S0WFYmc/6To0NuqEoJFoKQ68a7e3okIxTRCEUWaeny+8vC83b16c9gwhjLE4lsUaFVuI5YfEhDEhoKosM5O8vN9bUDAKWtFvXrxG3l3p9XiwFqUbuRk7c8ZoazPteGNriuXcXGKaQClkZOCyMnl80aQMAKCj3Tx1ylCUSynQMFoKqqz0rlunWNZwtKJnPn++sOdl75w5JBiMFTOMkDhWOGJUCHDs20FGSLKzIzCGQIBmZJCX93mXL5fGQiv6zYuKpN17vBlZl9kzhCAUohOSe27GvLmkoEDSNKaqbPlyae4cwjMpYytEAID643pfH40QUY6Wy4l3V3rLymQ7M1+8WNy3P3f2bDIwYD/SjzEWYw0exaESGUIYIRFjCY0dKOExofx88ZVXvStWTIDWZbqxWK6s9Gak41AojBlHorpanTCoyJ2toiIJATAGhaskIiA7HtjhKpUNPXpItvBLu3LWrlXsz3zxYvHVn89atkwax7McRgjjCPUlYsMwQhJC0qgP4cunKMjtjk2FmiasWiXtrvRmZxOOGWMgCOhEszE4SMf3xjgw5eWKICJBgPJyeUJ+iAloGosYMEJA15nTiXft9q5dexnLmFC+AcDhQLKM7ASOERJQXHHBREkHQhhjaaSS5GidOKHfs8l3/rzJ96CdwXlj0Wp5125vRiYJBhlCIMuo9bxx5oxpJ3JfUCBmZ2OPBxcWTgwYAmg9b547Z/BSKlXlDD6nvFweyTLGGpYFGEN7u3nvZt+xo1q0LRxr0eyzjElhiaMqSUrB7cYXLpgP3O87fdqIpOftyJllwapV0t693txcEgoxUUTBEOPe2IRmzO3BBculguVSRgaewIABAEBNjdbbSyUJqSpLS8N79nrXrlUs22hRCoRAW5v54FZ/S4vhScMTvmbcaCWd1keUJIlsPZcLtbaaD271t7Wa3N+0j1lhobRnrzc7mwSDVJLQ4SrVzmYHgLlzhbx5BAAsa2L1VFWliiJSVeZ2492V3pIS2bKAxChb27b5mpsNlwvZeEEcWZ8ZEUvkjgXG3GkPY3bhgvnAA7HpRv6bBQXS7kqv10sMg51vM30+a3xvjJucG25w3HyzEwAwRuMZMAwDA/TUacM0mceDdld6i4tlOywjWrYuXDC3bvWfPmV6PHbQSki8JtVxxkNhMcIxO3vW2PqAr60tZswKC6Wdu7xz5wotZ4xTp4wJY1QAsGGDcu11DrCRUmlpMVrOGFnZ5KWdQ7JFYpCtjg7rwQf9J5p1Hk+ZgjWf7Ixz2LZRStxufP68ufUB3/nzRqyYrVwp7dmbm5mJP/10ghhVBAybOf6aGg1jtGePt6REts8JOa4XL5jbHvSfOml4PNjm6yCEkd10NZrGjDNGSKRUcrvFlrPm1q3+1nh0o7hvf279MX2cnOewGMGEfr1hsIMH1Jf3e4uLY+OEhEB7u7Vtm7+xMSbZSlQfAgBaV/F5LPZJSLCsgxA2OGgsWID3vpyTny/ymkCbBgNjaGzUMzPJ7NnJyWf09tL2dnP5cinWabR3WA/FjhYAwli2G55gFgCdRMD4prajiwhBg4PmggV43/6sefME+2bDDkePY9h/7JBsmdu3dzbZQytqWRhCAkKSzXL3sQBLlh8GpgmDg8wwAGPAZJSKz6jXZm63cO4cPLi17+JFy75/xt98utDinLCz09q+zd/YMB5aPBvH02aGwQYG6MiCyWlmiYYBs2bhm2+Wc3JwIMAG+lkoxCJZypEWxbKY241aWqytD/R9fsGy758lXcLsyxbG4PdbDz7ob2rSRzL4SKE/t7ihEOvvp4EAy8kmt9zinDNHMIwkTThxlUgIdHfT73zH9fgT7osXrdOnrZpqvarKaGuzOjspQiCKIIhIFML7NCIlhMDgIFu8WNizN33ePGJfN07x4HbL77e2b/PX12vRnJALEwCYJhgGMwzGGGRnk7x8oaJcKVsrX3WVNHcuefHFnp+/0pedI1MqJqgShaRoFVlGK1YSSmHOHDJnDrn2WokxOH3abG4yj9QaR48aFy/Qvl4KCGQZCUK4ooZScLvRmTPm9m19u3an5+fPRMz4lDo6rEce9h8/rnO0uMK3LH4gijEG6Rlk/nyhqEguKZFXrpSuWiJGZJdSKCyUHU5sU/NPuoRRCrIM//rLrLw8EknGR5Mu04RTp8zj9UZ1tXH0qOH302CQYRwGTxTRwABduDAsZ/YJ25TJls9nPbTd39Cgp6Vhw2CWBarKKGUOB87x4qIiubxcWbVKWrJElCQU/Vm+mwkBX4f1F39xUVUFQRAYS0jCEgUMIdA0Vlgovv6PmcMWOnI0KNpODAywpkbj2DGz7qjR3GT4/VTXmSQh04QVK4TdlRmzZuHEMeNrkqDB49Po7LQe2u6vq9MlCTSNSRLKziYFy6Xi1dLqYnnFSik9DUd/L0+/DZs/A9i8qaO62nK5JEqnVSViDKoK5RUSP78VPdHoP0fA83hQeYVUXiEBQHc3bWw0Dh1Ujx3Tzp0zq6rUb39Le/Xn3vnzhbgZfORg0rA/xwE5j+puuc939KielycsWCCsKpKvvlpZuVLKySGjgsR5x3ClSoFgWL9eOXBwwO2eBpWIARhjQ/WaCAyd7tqdee21tgJxkePf0b9pmuziRev4cf2TT0KdPuvhRzMKCqQ4RCSyY4JBZlHmcePof4xVQM+dM156sdfpRNdd7ygslOfOJdEajyt/OyEVPoGqKnXrA92EJOqHxQbYkHwzrogRQoZBs7PJr96Yk5WFYxWLUcHr7rYMA2bNIvFpsJMnjX/+p/6GBp1SuOoq8a5veoqL5fh0rN9vMQa5uWQkSDFtJr4sgUH6V3/Z0eEjE3aoSKZKZIxGbxCEmGnC0qVSHGjB5R03+DswBllZ8dBELty/+13wmR92DQxQLgrNzfrvfx/82x9nf/nLrjj4p9dLIiABjK7u7Pv7LjdeuUpue9uU5YTc/4SMO6+04aVkiXDWyNFVTvdjfR8OxiefhP7me52myTIysKIgRUHp6RhjePoHXZ98ErIfax6mAHjAYpzAjX3LunatZJoUJcaFEgKMUnC5MD+NmsTQQ0xvxNFqbjaeeLwTAEQR8aJESsE0QRAQADzxeGdTkxErZkk8uMefU1goZmRg02TTAxhCoGssN5csWSpxTjUtfhIh0NFhPvaYPxBgkjS8+oVSkCQUCLDHdvjb2037ccukB8AohcWLxVmzsa4ntA/iX2aMQTegrEzOzMR8BvxYx5SdDmYUMIbBQbrj0a5zLeZYrYsoBacTnT9v7tjR2T9AufsxRTNk4eYEfLmcTnzNBnlkBX+sgMWZbqYURBEGB+mBP4Z8Povb5EjvDMua3O5NjAFDQCk8/YPumhrVPW49hWWB241qj2hPf7+L+0yTOzEW3ruRsD1C4PNZB/4Y6ugwRRHZ3jGjQIDWVVyIZTbW5SwRNI3xEOKSpVJxsVxaKhcUiNHFo6PGO5IVNPrRj7p+9cvBzExbGXpCoKeH3nGH+5kfZSc9ADZqjGNwkDY36zU1el2tdvKk3t5uEUwUh2Sb1rNR/bD4AYtYZsMAVeWBeTR/vlhcLK0pUVavlhYsELjZv0SWGKCEweNE4/XXBn7yk+6MDGyfSnDMduzI3HxvWuKB5ogKiaYnpsnOnTPr6rS6Wq22Tm89b/AQvqJgUeQqTYpvqZMDWDQv5y+g60xVmSgipxMvXiwUrZbXrJFLS+VoDzSiE+JgYnyh33wz8PQPuhQFAcSg3/jXBYLsmWeybr/dHQdm0Xo+Wpj8fqumRqut1erqtJYWMxig/Igtb+8H6FKTOIxlO2UWkwvYqOCFsw8qE0XkzSXLCsSSNXLxGnnZMikjA8cR44mgdeCg+vB2P3eSYrVG3MRSCi+9lHP9DQ6bmI0alOntpSdP6rW1Wu0RrbnZ8Pstw2CyjEQRcbs1KgWbcYCNCp6uM97ewuVCs2YJywqktWXymhJ52TJRFFFMsnXihL75Hl8gQEeS+Bj4rc4UBb/6am7hKikmOTNNOHlSP1KjVVdrTU16R4fFZyIIwIVpQp6MkGzHd54ewIbpIv4+us4sCyhlHg/OzxeXLxeXr5BKS5SC5eKELKO93bp3c0drq+l0olgjF8OMGT8h/39+MSs/X5iQg5w8YVTXqA0NenOz0dZq9PdTjBEhIEkoYgtsyjpCts5bjrXUU+TuRt4HY5AkJIoIAA0MsJYWo75ebzlj9vZaE6LV20sfecR/9myiaHFhdTrRxYvWww/5OzsnLirpH6Dnz5tNjcbZFmNggAGEU68c5hgdmITcwElXiZHwrmmGmaTTifPzhdXFcmmJXLRaXrBAsKMJe7qtHTs6q6pU+2W2duRsYIAWF8u7dnlzvLYKFNpazfp6veaIWntEa201BwfDqWdBANuNnzHG0sxSiRH1YpqgqowxJorI6yWrVsnlFfKaYvmq0bLpoyqlsGz1WA891FldraWloWShFcGsv58VFUl79npzcgi1AJMxo7fRMzQMdvq0WVenVX2mHq/XOnwW75qkKDhSQTwGeARjcfoBi1gpywJNY6bJEEI5OfiqJeLq1XJZmbxihZyVNTybPr5DHSmAeWyHv7ZWt3k8JBJstammBAH6+9mKFeILL3rnz5+gsHVUB7m3hzY16dXV2tE67dRpw+ezGGOCgGQZRecfLh3KnUYJ41PnVMI0wLSYx4PnLxBWrpA3XKMUFUlz5woj39YOiecL13LGeOghf0uL3QMH4aIzAxiAKF7m840vZ4ODbPZssnOXt7BQiil1PmzPXbxoHq/X/3hAbTiunz1rDA5SghERQJIQDz0zZovZTwpgPDSlaczlwrNnk+XLpdIyubhYXrhQdDrjyaZHrwXG8PHHoWd+2NXVRW2yDN4ThFLIzsaEoM5Oy7KY241tYhYKMY8HP/3DrFtuccZUxjOql6aGWMtZ4+hRrfqw1tiot7dbgQCVZSTLCECa8IBz8gFDCEyTLVsmXX+Do6xMXrZMSk8f7g7HEcuIMOzf/Hrw+ed7LIspir2DchhCQbZqlfTNuz0FBZIoopYW49//bfCjj0JOp62sPPfPANCjj2bc9U0PxF4PEq39osHr76cnTujVh7U//CHU1KRLkjwhPx8LMJI3b0dM/Dx6SwYC7M++6Hr44Yx58wR+EjuavsckVWG0LMAEAgH63HPd+/f3iyKyGdvGGIKD7MabHJWVuStXSpmZJD0dL1gg/vmfu4JBWlWl2Tncz9sVIATvvx8832pWlCuKA1kUsO1XuNT+JMo5YwwUBc2dK6xdq7S3m4cOqQ6HwBiyv9TJ8cP461V9qvIy+kiH8fgC82HlTqCpSX/gfv8bvxp0uZDN3FW4E3MO/v73s5zOcMaZx8YYg4ceziwrk3npqp1pIAQeD37zPwP33ec7dlQj2K4hHDXKw3+4V2MY7MABlRBeGhPnSAgwSUIX280zZ4w4YnrRz+HFz4zBv/zLwKaNHbW1Gm9JafOZvOXO177uzs0lpskE4VKJIKUgCHD33R77K86ZUUYGbmjQN2/2vfYP/YbBuGcdfxaNgSBAW6vZ1mpKEqJ0mgATBOjpoY0Nekwh85E7mhA4e9bYutX3/HPdpgGxBjIsC9Iz8G1fd8GIU+h8H1xzjWP58nBbvphCIYzBCy/03L/Fd+qUweO58XmBvNi3qdno7LREEbEE8qc4kQPOXCserlYh9gLbiCsaCrKfv9r/rbs7PvlY9XgwjrHsghAYHKQ33eRcuHCU85zhhjwOdNtt7lg7K/Onpafjzz7Tvv3tjn0v9/FWPHFoSP691YdVhJBtsCbhjDNjIIpwvF4PhZj9vHskBw0A7/8+uHFjx86dPaEQ83hQHCUhlIJDwXfc4R5nsRiDW291LVggxCRkEXXtciFDZ3v29G78dsfvfhfkk+ea0749M01WV6dFXWHAplolDgGGfD6ruUmfcN/xN4x4mgcOqPff73v00c6mJj0jA8dRN8jBGBigN3/BUVws0zEqt7iQpaXju+5Ks9e2a3RRy8zEp04bTzzeed99vo8/DkWCHdSypUtOnTIuXDCHckksbt6R6GEInnSvq9PWlMgTaj++uz/7TP3lvw58+GHIspjTieM2DDBUGLlxY1p4y6KxNRKDr33d9ca/DbS1WrIcs07josYT3IcOqlWfqddf7/jrOz3r1yuYTBAODbeoPar19rL0dG6e2dB02ZRKWETIePuMYeGc6LuDMAbDgPfeC265z3f/Ft977wVlGblcOCbFMqr1+l9fcq5YOUEbAISAMnC78d13p/GMQdz7g1JwuZAso/ffD2693/e/7+145+0gt47R9y+NNGCffqqiy9gGi08rCokDJkmosVHv6bYys0i4iIwCoEside6s+dFHwbffDtbX64wxhwPzZHEitWa88ic9nWzclGav3R0wBl/5iuvX/zHY2KiPc/+iTbrkdmPG4NAh7dAhrbBQ+uIXnTfe5Fi0SBxppxGCQIDV1+tRznv8RUhJAEwQoK+P1h3Vr7vOEQ5wEACAri7r0EH1ww9DVVWqz2dJEnI6EQDi2zDBgTH099Mnn8pcvMhWs49I/8ZHHsnYssWXeF6Gv4LLhQCgsVGvq9Nee61/7VrlppscV29QIgfIuC6tr9c6O+nl99Gx6QEsEnI9fly/8UaHYTBfh3XkiHboU7WmWmtrM3l+j3fCS1bJLY+KlZcr37jDM37D0WHzpBTWrVduvdX1m98M8g73SYHN4UBOJwqF2LvvBt59N5iXR0pKlIoKubRMmTWLyDJqOK4HAjS6fvLSAbtYVcu6iouxyJM5cmvwvpDLlonX3+A8UqOeOGH091PTDBd5QbJv3+UqlzJ4/R9zCwtjO/vF0e3osO786/b+fmvUKxgTmRjHQNdBVSkhyOPBS5eKZWXywYNqQ4OuKJd9HULjxeyHnexKJmBDFoUFg0wUkaKMV+SV+BAE6O2hj303c+OmeIpB+Uf+678CTz7RmZaGk5u/jo4icmWoaUzXmdOJ+IWOl//aeNU4YwGWnCIczhUzM7HLhaJr6ycFrV56y585v7MpLb5yax5gvPVW1223uft6J+XmlOjaeqcTZWbikWhNQyxxrFlO3uDGcu5c4anvZaEEzm9xxrjjsczFSwSbUfxEjNwYe5eN5zlOAWCTPRACfsfR3z2XPXs2sc81xgIsIwM/+2w2z45O1Y17w0KFbBoc56kEbKCfPv54VkWFwtMxCQqrZUFxsfzUU1nBIJ0OwOLMil0ZgHHTdfe3PH/5V+5ktTfixuxrX3dt3JQ26r1GU4Pa/0DAOFq3fsX1xBOZyT3XxfnRo49m3n67u6+PCsJMR+sKAIwQ6O2l669WnnkmG2OU3BteI0/7wdNZ117r6O2lM7Od3BUDGC+lLlurvPii1+VCk9GRlBMQhwP99IWcqzc4+vspmUI5i8OMTds9znbQ6u+nKwvl3btzMjLw5HV54yGrtDS8c2dOWZnS1zuVupGOvaRoBt3jbAetvj5aUqLs2+fNzJz0nnwcM48H7670btigTJVu/J9iwzha69YplXtysrOnqIMixywjA7/0kvfGG50z1p7NLMB4BVVPD/3Sl5yVe3KnQLZGkbM0/OLOnNtvd/f00KQ3Pxih9Gisckby5j0Wo85lk4cWY9DfT7/xDc+zz2bLCpr67qQ8FSCK6OYvOHUNqqo0QtCkzgEhEhMzmCmA8coO04Qnn8zctj0DMIJpaocU6b6/4RolP1/4wx9CpsmG3Wc6jYDNCJUYudT3Z69477zLY1m858t0zofHrm79iuu112elp2PLZJM2n0m/A3My3JFw5d6hQyo/9zEtLbwu0yQ0HAD76KOQqjKM0SR1O4rVFZtBNowx+OQTtfW8WbFOcThQIvH4xNHi9frPPNP9+mv9oogmz/1BCMV0g06s9zhPriLKysL//d+Bezf72tpiuM4vuWPo0j1ry33+//ztYFYWRmjydilMeAQ5oXucp2Cx0tNxY6N27+aOI0e0+MqBExn8CrGGBn3zPR1HjqgxNbKaGvd5xjnOlgUeD25vt7Y+4Hv33WB8TWXj1oSCAB9/HNpyn6+tzUxLw6Y586IKeXkzxYZFGzNRRKbJ3nknKIiotFSOaInJ+0buOL/xxuAzP+zml9pPmXDHxOxnImAQ7vOPMEYffBAaGGDXXefgjtpkeGacoyIEu3f1vvhijyQhQUBTSFMZALHfuXnmplf4OmZm4n/+p4FHHu7s76eETHxUJA41yOsqv/dU56uv9vFG3FPrVKCYmhnN6HwYr8RKT0fvvBPYcp/v3DkDJ5WGcJHlt6v89reB9HQ8lT2L4xtXQIkAp4719do9m3yHD6vJoo6cEDY16fds8h04EJoSQvinARiEuyzj7m5r+zb/O28ngTpyQnjooHr/Fp/9NjuTpkhiUIkkL++7saSbp4h0jEUdDYO9805QUVBJSZzUMdJm5803A997qiukssSb+SWDKApjmLfhPxywaWGJkbrXkQWwaEj0MQBCCCNEEEKMMUIQIeiD90Nd3ZSfboopghUhhPv39f30Jz1EQLE0JZ8RzD6J1QvD1v0yMCK0lTEW7lo8PEI28rOXnhC56oeveEYG/tUvBzo7rWefzeYHGuxkh3mEUNfZ3/6o+9e/HkzuCahkr96kABZZd44BHio/DiM01F8rUu2EANjQH2LRYcyI1vKcOmZk4N+/F+zqsp5/Lnv+AnFCzMJdMnus7/9N9wcfBGNq3DJlPoytRV+/riOu2BcaTY+xy/+Q+GuYjI0ZHeJnnGflCs8+l71unTIOZvy/zp41H/9u+CrLGUYIGUISQsLl65acXlNckvBoUsLG/6aYwWLGOGhFqGNnl7V9m///vRWMdCMc6ckRAocOqps2djQ3GzMPLYiJzcVKOqYmQ0UpNe34/5w6Wha8+27QoaCSEjnSRCLc8RQBxvDWW4Enn+wKBulMIIRj0g57WbEZBxhjJmOGfTHlHJ0Q9OGHoc4uWloqKwqK9MAzTPbaPwz8/d/3IARx97mfUYDFasPQZEJFY4Lq8tcFhGBggC5bJn35VldBgYQxnD9vvPVWoKZac7swoBkec0IYy2OYmJkIGGPMZCxRbYUxqCrTdeZwYIQgFKKEoERacsxAwIRpn+kQVEnY/5SCrCDeGxUAPJ7wtcBXwmAA1A4HFKYVKgpgJS5Ylz2TXkL+CoEKokIKMHMBY8xizIDUiGIdttT+9KnBFFrDJcwORZh6CWOUmgBWCqERNsyWFRemdhNZY/XSSWlEm8EOYaqgooyZCd7ElBpTAxgbEqzUSA5gkxq8sCKprNSIkdajKZUwxhiAmVwfKzUmC7BEooJ/8kQRTT1gKSp4hUmYrRvoUmMMcj8NgKHUwk/ewKklSAGWGinAUmNo/H/CigdgH2d4DwAAAABJRU5ErkJggg==">
+
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500&family=Noto+Sans+Arabic:wght@400;500;600;700;800&family=Noto+Sans+SC:wght@400;500;700;800&display=swap" rel="stylesheet">
+<script>(function(){var t=null;try{t=JSON.parse(localStorage.getItem("ad_theme"))}catch(e){}if(t!=="light"&&t!=="dark")t=(window.matchMedia&&matchMedia("(prefers-color-scheme:dark)").matches)?"dark":"light";document.documentElement.setAttribute("data-theme",t)})()</script>
+<style>
+*{box-sizing:border-box}
+:root{--ink:#0B1220;--sec:#2A3142;--blue:#1752D2;--red:#B42318;--line:rgba(11,18,32,.12);--g1:#2260E8;--g2:#1243B6;--sw:264px;color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--g1:#1B54DC;--g2:#0E3394}}
+:root[data-theme="dark"]{--g1:#1B54DC;--g2:#0E3394}
+html{scroll-padding-top:calc(96px + env(safe-area-inset-top,0px));height:100%}
+body{margin:0;min-height:100%;font:500 15px/1.45 Inter,"Noto Sans Arabic","Noto Sans SC",system-ui,sans-serif;color:var(--ink);background:linear-gradient(135deg,var(--g1),var(--g2)) fixed;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+body[data-sb=collapsed]{--sw:96px}body[data-sb=hidden]{--sw:0px}
+button,input,select,textarea{font:inherit;color:inherit}
+a{color:inherit}
+h1,h2,h3,p{margin:0}
+svg.ic{flex:none;display:block}
+:focus-visible{outline:3px solid var(--blue);outline-offset:2px;border-radius:12px}
+.stars{position:fixed;inset:0;z-index:0;pointer-events:none;overflow:hidden}
+.stars svg{width:100%;height:100%;display:block}
+.stars path{fill:#fff;opacity:.95;transform-box:fill-box;transform-origin:center;animation:spin var(--d) linear infinite}
+.stars path.rv{animation-direction:reverse}
+@keyframes spin{to{transform:rotate(360deg)}}
+body.rm .stars path{animation:none}
+@media (prefers-reduced-motion:reduce){.stars path{animation:none}}
+.glass{background:linear-gradient(145deg,rgba(255,255,255,.9),rgba(255,255,255,.62));-webkit-backdrop-filter:blur(28px) saturate(170%);backdrop-filter:blur(28px) saturate(170%);border:1px solid rgba(255,255,255,.85);box-shadow:0 14px 36px rgba(8,34,110,.28),inset 0 1px 0 #fff}
+.glass.lt{background:linear-gradient(145deg,rgba(255,255,255,.72),rgba(255,255,255,.42))}
+.top{position:fixed;inset:0 0 auto 0;z-index:30;height:calc(72px + env(safe-area-inset-top,0px));padding:env(safe-area-inset-top,0px) 24px 0;display:flex;align-items:center;gap:14px;border-width:0 0 1px;border-radius:0}
+.brand{display:flex;align-items:center;gap:10px;text-decoration:none;font-weight:800;font-size:20px;white-space:nowrap}
+.logo{width:36px;height:36px;border-radius:11px;display:block;box-shadow:0 0 0 1px rgba(255,255,255,.7)}
+.nav{display:flex;gap:30px;margin-inline-start:28px}
+.nav a{position:relative;padding:24px 0;text-decoration:none;font-size:14px;white-space:nowrap}
+.nav a[aria-current=page]{font-weight:700}
+.nav a[aria-current=page]::after{content:"";position:absolute;inset:auto 0 12px 0;height:3px;border-radius:2px;background:var(--blue)}
+.sp{flex:1}
+[dir=rtl] svg.ic.ar{transform:scaleX(-1)}
+.gb{width:40px;height:40px;border-radius:50%;border:1px solid rgba(255,255,255,.9);background:linear-gradient(180deg,rgba(255,255,255,.96),rgba(255,255,255,.7));box-shadow:0 4px 10px rgba(8,34,110,.25);display:grid;place-items:center;cursor:pointer;position:relative;transition:transform .2s,box-shadow .2s;padding:0}
+.gb:hover{transform:translateY(-1px);box-shadow:0 8px 16px rgba(8,34,110,.3)}.gb:active{transform:scale(.92)}
+.gb.sm{width:32px;height:32px}
+.gb.on svg{fill:var(--blue);stroke:var(--blue)}
+.gb.on[data-act=like] svg,.cnt .lk.on svg{fill:#E5253B;stroke:#E5253B}
+.gb[data-act=like].on{animation:pop .35s cubic-bezier(.32,.72,0,1)}
+@keyframes pop{40%{transform:scale(1.18)}}
+.dot{position:absolute;top:7px;inset-inline-end:8px;width:10px;height:10px;border-radius:50%;background:var(--blue);border:2px solid #fff}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;height:44px;padding:0 22px;border-radius:22px;border:1.5px solid transparent;font-weight:700;font-size:14px;cursor:pointer;text-decoration:none;white-space:nowrap;transition:transform .2s,box-shadow .2s,background .2s}
+.btn:active{transform:scale(.96)}
+.btn.pri{background:var(--blue);color:#fff;box-shadow:0 6px 16px rgba(23,82,210,.35)}.btn.pri:hover{background:#1346b8}
+.btn.pri[disabled]{background:#8A94A8;box-shadow:none;cursor:not-allowed}
+.btn.sec[disabled]{opacity:.5;cursor:not-allowed}
+.btn.sec{background:rgba(255,255,255,.92);border-color:rgba(11,18,32,.2)}.btn.sec:hover{background:#fff}
+.btn.out{background:rgba(255,255,255,.92);border-color:var(--blue)}
+.btn.dark{background:var(--ink);color:#fff}
+.btn.danger{background:#fff;border-color:var(--red);color:var(--red)}
+.btn.sm{height:38px;padding:0 16px}
+.avt{display:grid;place-items:center;border-radius:50%;background:#DCE6FF;border:1.5px solid #fff;font-weight:700;font-size:11px;flex:none;width:32px;height:32px;text-decoration:none}
+.avt.big{width:40px;height:40px;font-size:13px}
+.sb{position:fixed;z-index:25;inset-inline-start:24px;top:96px;bottom:24px;width:240px;border-radius:28px;padding:18px 12px;display:flex;flex-direction:column;overflow:hidden auto;transition:width .35s cubic-bezier(.32,.72,0,1),transform .35s cubic-bezier(.32,.72,0,1),opacity .25s}
+body[data-sb=collapsed] .sb{width:72px}
+body[data-sb=hidden] .sb{transform:translateX(-120%);opacity:0;pointer-events:none;visibility:hidden}
+[dir=rtl] body[data-sb=hidden] .sb{transform:translateX(120%)}
+.sb-h{display:flex;align-items:center;justify-content:space-between;padding:0 12px 14px}
+.lab{font-size:10.5px;font-weight:700;letter-spacing:1.2px;color:var(--sec);text-transform:uppercase}
+.si{display:flex;align-items:center;gap:14px;height:44px;padding:0 16px;border-radius:16px;text-decoration:none;font-weight:600;font-size:14px;position:relative;margin-bottom:4px;border:0;background:none;width:100%;cursor:pointer;text-align:start;transition:background .2s,transform .15s}
+.si:hover{background:rgba(255,255,255,.7)}.si:active{transform:scale(.98)}
+.si[aria-current=page]{background:var(--blue);color:#fff;font-weight:700;box-shadow:0 6px 14px rgba(23,82,210,.35)}
+.badge{margin-inline-start:auto;min-width:30px;height:22px;border-radius:11px;background:#fff;border:1px solid var(--line);display:grid;place-items:center;font-size:12px;font-weight:700;color:var(--ink)}
+.hr{height:1px;background:var(--line);margin:12px 12px}
+.sb .lab{padding:6px 16px 8px}
+.sb-h .lab{padding:0 0 0 4px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;min-width:0}
+html[lang=ar] .lab{letter-spacing:0}
+.hash{color:var(--blue);font-weight:800;width:20px;text-align:center;font-size:16px}
+.sp2{flex:1;min-height:16px}
+.promo{margin:0 0 12px;padding:18px;border-radius:22px;background:rgba(255,255,255,.75);border:1px solid #fff;display:block}
+.promo b{display:block;font-size:16px;margin:10px 0 4px}.promo span{display:block;font-size:12.5px;color:var(--sec)}
+.promo a{display:flex;justify-content:space-between;align-items:center;margin-top:12px;font-weight:700;font-size:13px;text-decoration:none}
+.mini-star{width:34px;height:34px;animation:spin 14s linear infinite}
+.sb-f{display:flex;flex-wrap:wrap;gap:2px 6px;align-items:center;padding:6px 16px 0;font-size:12.5px}
+.sb-f button{background:none;border:0;cursor:pointer;padding:4px 2px;color:var(--sec);font-weight:500}.sb-f button[aria-pressed=true]{color:var(--ink);font-weight:700}
+.narrow{display:none}
+body[data-sb=collapsed] .sb .txt,body[data-sb=collapsed] .sb .lab,body[data-sb=collapsed] .sb .promo,body[data-sb=collapsed] .sb .hr+.lab,body[data-sb=collapsed] .sb .sp2{display:none}
+body[data-sb=collapsed] .si{justify-content:center;padding:0}
+body[data-sb=collapsed] .badge{position:absolute;top:6px;inset-inline-end:8px;min-width:10px;width:10px;height:10px;padding:0;background:var(--blue);border:2px solid #fff;font-size:0}
+body[data-sb=collapsed] .sb-h{justify-content:center;padding-bottom:14px}
+body[data-sb=collapsed] .sb-h .lab{display:none}
+body[data-sb=collapsed] .sb-f{display:none}
+.scrim{display:none}
+main{position:relative;z-index:1;padding:96px 24px 48px;margin-inline-start:var(--sw);transition:margin .35s cubic-bezier(.32,.72,0,1);min-height:100vh}
+.panel{border-radius:32px;padding:36px;margin-bottom:24px}
+.ph{display:flex;align-items:flex-start;justify-content:space-between;gap:16px;flex-wrap:wrap}
+h1{font-size:34px;font-weight:800;letter-spacing:-.5px;line-height:1.15}
+h2{font-size:24px;font-weight:800;letter-spacing:-.2px}
+.sub{color:var(--sec);font-size:16px;margin-top:6px}
+.search{display:flex;align-items:center;gap:12px;height:52px;max-width:720px;margin:0 auto 24px;padding:0 22px;border-radius:26px;background:rgba(255,255,255,.88);border:1px solid var(--line);transition:box-shadow .2s,border-color .2s}
+.search:focus-within{border-color:var(--blue);box-shadow:0 0 0 4px rgba(23,82,210,.25)}
+.search input{flex:1;border:0;background:none;outline:none;font-size:15px;min-width:0}
+.search input::placeholder{color:#4A5366}
+.tools{display:flex;gap:12px;align-items:center;flex-wrap:wrap}
+.tabs{display:flex;gap:30px;border-bottom:1px solid var(--line);margin-bottom:18px;overflow-x:auto;overflow-y:hidden;scrollbar-width:none}
+.tabs::-webkit-scrollbar,.snav::-webkit-scrollbar{display:none}
+.tabs button{background:none;border:0;padding:6px 0 14px;font-size:15px;cursor:pointer;position:relative;white-space:nowrap;font-weight:500}
+.tabs button[aria-selected=true]{font-weight:700}
+.tabs button[aria-selected=true]::after{content:"";position:absolute;inset:auto 0 0 0;height:3px;border-radius:2px;background:var(--blue)}
+.tabbar{display:flex;align-items:flex-end;justify-content:space-between;gap:16px;border-bottom:1px solid var(--line);margin-bottom:18px;flex-wrap:wrap}
+.tabbar .tabs{border:0;margin:0}
+.tabbar .tools{margin-bottom:10px}
+.row{display:flex;gap:12px;align-items:center;justify-content:space-between;flex-wrap:wrap}
+.chips{display:flex;gap:10px;flex-wrap:wrap}
+.chip{height:38px;padding:0 16px;border-radius:19px;border:1px solid rgba(255,255,255,.9);background:rgba(255,255,255,.85);font-weight:600;font-size:13px;cursor:pointer;transition:transform .15s,background .2s}
+.chip:hover{background:#fff}.chip:active{transform:scale(.95)}
+.chip[aria-pressed=true]{background:var(--ink);color:#fff}
+.sel{position:relative;display:flex;align-items:center;height:44px;border-radius:22px;background:rgba(255,255,255,.92);border:1px solid rgba(255,255,255,.9)}
+.sel select{appearance:none;-webkit-appearance:none;border:0;background:none;height:100%;padding:0 44px 0 20px;font-weight:600;font-size:13.5px;cursor:pointer;outline-offset:2px}
+[dir=rtl] .sel select{padding:0 20px 0 44px}
+.sel .ic{position:absolute;inset-inline-end:14px;pointer-events:none}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:28px 24px}
+.card{display:flex;flex-direction:column;min-width:0}
+.cover{position:relative;aspect-ratio:3/2;border-radius:22px;overflow:hidden;box-shadow:0 0 0 1px rgba(11,18,32,.08);transition:transform .35s cubic-bezier(.32,.72,0,1),box-shadow .35s;background:#E3EAFF}
+.cover>svg{width:100%;height:100%;display:block}
+.card:hover .cover{transform:translateY(-4px);box-shadow:0 0 0 1px rgba(11,18,32,.08),0 16px 28px rgba(8,34,110,.28)}
+.pill{display:inline-flex;align-items:center;height:26px;padding:0 11px;border-radius:13px;background:rgba(255,255,255,.78);border:1px solid var(--line);font-size:11.5px;font-weight:600;white-space:nowrap}
+.cat{position:absolute;top:14px;inset-inline-start:14px;height:30px;font-size:12px;background:rgba(255,255,255,.82);-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px)}
+.acts{position:absolute;bottom:12px;inset-inline-end:12px;display:flex;gap:8px}
+.acts .gb{width:38px;height:38px}
+.ttl{font-size:16.5px;font-weight:700;line-height:1.35;margin:14px 2px 10px;min-height:44px;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.meta{display:flex;align-items:center;gap:10px;margin:0 2px 10px;font-size:13.5px}
+.meta .au{font-weight:600;flex:1;min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.cnt{display:flex;gap:12px;color:var(--sec);font-size:13px;margin-inline-start:auto}
+.cnt span{display:flex;align-items:center;gap:5px}
+body.nostats .cnt{display:none}
+.tags{display:flex;gap:8px;margin:0 2px;flex-wrap:wrap}
+.more{display:flex;justify-content:center;margin-top:32px}
+.empty{text-align:center;padding:56px 16px;display:grid;justify-items:center;gap:10px}
+.empty .ei{width:64px;height:64px;border-radius:50%;background:rgba(255,255,255,.9);display:grid;place-items:center;margin-bottom:6px}
+.empty h3{font-size:19px;font-weight:800}.empty p{color:var(--sec);max-width:380px}
+.people{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:16px}
+.pc{display:grid;grid-template-columns:120px 1fr;gap:16px;padding:14px;border-radius:24px;background:rgba(255,255,255,.88);border:1px solid #fff;position:relative}
+.slot{position:relative;min-height:120px;border-radius:16px;background:#EEF3FF;border:1.5px dashed rgba(23,82,210,.5);display:grid;place-items:center;align-content:center;gap:6px;font-size:12px;color:var(--sec)}
+.slot .avt{position:absolute;top:-4px;inset-inline-start:-4px;width:42px;height:42px;border-color:var(--blue);font-size:12px;background:#DCE6FF}
+.pc b{font-size:17px;display:block;margin-top:4px}.pc span.r{display:block;font-size:13.5px;color:var(--sec)}
+.pc .btn{margin-top:10px;width:100%}
+.list{display:grid;gap:14px}
+.item{display:flex;gap:18px;align-items:center;padding:18px 20px;border-radius:24px;background:rgba(255,255,255,.88);border:1px solid #fff;flex-wrap:wrap}
+.item .main{flex:1;min-width:220px}.item h3{font-size:17px;font-weight:800;margin-bottom:2px}.item .d{color:var(--sec);font-size:13.5px}
+.item .tg{display:flex;gap:8px;margin-top:10px;flex-wrap:wrap}
+.co{width:52px;height:52px;border-radius:16px;background:#DCE6FF;display:grid;place-items:center;font-weight:800;border:1.5px solid #fff;flex:none}
+.date{width:64px;height:68px;border-radius:18px;background:#fff;border:1px solid var(--line);display:grid;place-items:center;align-content:center;text-align:center;flex:none}
+.date small{font-size:11px;font-weight:700;letter-spacing:1px;color:var(--blue)}.date b{font-size:26px;line-height:1}
+.acts2{display:flex;gap:10px;align-items:center}
+.coll{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:20px}
+.cl{padding:12px;border-radius:26px;background:rgba(255,255,255,.88);border:1px solid #fff;cursor:pointer;text-align:start;font:inherit;transition:transform .25s}.cl:hover{transform:translateY(-3px)}
+.mos{display:grid;grid-template-columns:2fr 1fr;grid-template-rows:1fr 1fr;gap:6px;aspect-ratio:3/2;border-radius:18px;overflow:hidden}
+.mos>div{overflow:hidden}.mos>div:first-child{grid-row:1/3}.mos svg{width:100%;height:100%;display:block}
+.cl b{display:block;margin:12px 4px 0;font-size:16px}.cl span{display:block;margin:0 4px 4px;font-size:13px;color:var(--sec)}
+.hdr-cover{height:160px;border-radius:24px;background:#EEF3FF;border:1.5px dashed rgba(23,82,210,.5);display:grid;place-items:start center;align-content:start;padding-top:30px;gap:8px;color:var(--sec);font-size:13px}
+.pr{display:flex;gap:24px;align-items:flex-start;margin:0 0 0 12px;flex-wrap:wrap}
+.pr .big{margin-top:-56px}
+.pr .big{width:120px;height:120px;border-radius:50%;background:#DCE6FF;border:6px solid #fff;outline:2px solid var(--blue);outline-offset:-8px;display:grid;place-items:center;font-size:32px;font-weight:800;flex:none}
+.pr .who{flex:1;min-width:220px;padding-top:14px}
+.pr .tools{padding-top:14px}.pr h1{font-size:28px}
+.stats{display:grid;grid-template-columns:repeat(4,1fr);margin-top:22px;border-radius:20px;background:rgba(255,255,255,.75);border:1px solid #fff;padding:12px 0}
+.stats div{text-align:center;border-inline-start:1px solid var(--line)}.stats div:first-child{border:0}.stats b{display:block;font-size:22px;font-weight:800}.stats span{font-size:13px;color:var(--sec)}
+.cards3{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:24px}
+.box{padding:22px;border-radius:24px;background:rgba(255,255,255,.88);border:1px solid #fff;min-height:170px}
+.box h3{font-size:17px;font-weight:800;margin-bottom:12px}.box .tg{display:flex;gap:8px;flex-wrap:wrap}
+.lnk{display:flex;justify-content:space-between;align-items:center;padding:7px 0;font-weight:600;text-decoration:none;font-size:14px}
+.set{display:grid;grid-template-columns:280px minmax(0,1fr);gap:24px;align-items:start}
+.set>*{min-width:0}
+.snav{padding:24px 16px;border-radius:32px}
+.snav button{display:flex;gap:14px;align-items:center;width:100%;height:44px;padding:0 16px;border-radius:16px;border:0;background:none;font-weight:600;font-size:14px;cursor:pointer;margin-bottom:8px;text-align:start}
+.snav button:hover{background:rgba(255,255,255,.7)}
+.snav button[aria-selected=true]{background:var(--blue);color:#fff;font-weight:700}
+.fld{margin-bottom:20px}.fld label{display:block;font-weight:700;font-size:13.5px;margin-bottom:8px}.fld label i{font-style:normal;font-weight:500;color:var(--sec);margin-inline-start:4px}
+.fld input,.fld textarea{width:100%;border-radius:14px;border:1px solid rgba(11,18,32,.25);background:rgba(255,255,255,.96);padding:14px 16px;font-size:15px;outline:none;transition:box-shadow .2s,border-color .2s}
+.fld textarea{min-height:96px;resize:vertical}
+.fld input:focus,.fld textarea:focus{border-color:var(--blue);box-shadow:0 0 0 4px rgba(23,82,210,.3)}
+.fld [aria-invalid=true]{border-color:var(--red)}
+.fld .h{font-size:12.5px;color:var(--sec);margin-top:6px}.fld .er{font-size:12.5px;color:var(--red);margin-top:6px;font-weight:600}
+.g2{display:grid;grid-template-columns:1fr 1fr;gap:24px}
+.fb{display:flex;gap:12px;align-items:center;justify-content:flex-end;margin-top:8px}.fb .st{margin-inline-end:auto;font-size:13.5px;font-weight:600;color:var(--sec)}
+.tr{display:flex;align-items:center;justify-content:space-between;gap:20px;padding:16px 0;border-bottom:1px solid var(--line)}.tr b{display:block;font-size:15px}.tr span{font-size:13px;color:var(--sec)}
+.sw{width:56px;height:32px;border-radius:16px;border:0;background:#8A94A8;position:relative;cursor:pointer;flex:none;transition:background .25s;padding:0}
+.sw::after{content:"";position:absolute;top:3px;inset-inline-start:3px;width:26px;height:26px;border-radius:50%;background:#fff;box-shadow:0 2px 6px rgba(0,0,0,.3);transition:transform .3s cubic-bezier(.32,.72,0,1)}
+.sw[aria-checked=true]{background:var(--blue)}.sw[aria-checked=true]::after{transform:translateX(24px)}
+[dir=rtl] .sw[aria-checked=true]::after{transform:translateX(-24px)}
+.seg{display:inline-flex;padding:4px;border-radius:24px;background:rgba(255,255,255,.88);border:1px solid var(--line)}
+.seg{flex-wrap:wrap}
+.seg button{height:40px;padding:0 22px;border-radius:20px;border:0;background:none;font-weight:600;cursor:pointer}.seg button[aria-pressed=true]{background:var(--blue);color:#fff;font-weight:700}
+.dz{display:flex;gap:20px;align-items:center;justify-content:space-between;flex-wrap:nowrap;margin-top:28px;padding-top:28px;border-top:1px solid var(--line)}
+dialog{border:0;border-radius:28px;padding:32px;max-width:440px;width:calc(100% - 32px);color:var(--ink);background:#fff;box-shadow:0 30px 80px rgba(8,34,110,.5)}
+dialog::backdrop{background:rgba(8,20,70,.5);-webkit-backdrop-filter:blur(6px);backdrop-filter:blur(6px)}
+dialog h3{font-size:20px;font-weight:800;margin-bottom:8px}dialog p{color:var(--sec);margin-bottom:24px}dialog .fb{margin:0}
+.pop{position:fixed;z-index:40;top:calc(80px + env(safe-area-inset-top,0px));inset-inline-end:24px;width:340px;max-width:calc(100% - 32px);border-radius:24px;padding:18px}
+.pop h3{font-size:16px;margin-bottom:10px}.pop .n{display:flex;gap:12px;padding:10px 0;border-top:1px solid var(--line);font-size:13.5px}.pop .n b{font-weight:700}
+
+.ft{padding:32px 36px 28px;margin-bottom:0}
+.ft .cols{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:28px}
+.ft .bd{display:flex;align-items:center;gap:10px;font-weight:800;font-size:18px;margin-bottom:10px}
+.ft .tg{color:var(--sec);font-size:13.5px;max-width:260px}
+.ft h4{margin:0 0 12px;font-size:11px;font-weight:700;letter-spacing:1.2px;text-transform:uppercase;color:var(--sec)}
+html[lang=ar] .ft h4{letter-spacing:0}
+.ft a,.ft button.lk{display:block;padding:5px 0;font-size:14px;font-weight:600;text-decoration:none;background:none;border:0;cursor:pointer;text-align:start;color:var(--ink)}
+.ft a:hover,.ft button.lk:hover{color:var(--blue)}
+.ft .cp{margin-top:24px;padding-top:18px;border-top:1px solid var(--line);font-size:13px;color:var(--sec)}
+.rules{display:grid;gap:14px}
+.rule{display:flex;gap:18px;align-items:flex-start;padding:20px;border-radius:24px;background:rgba(255,255,255,.88);border:1px solid #fff}
+.rule .nm{width:40px;height:40px;border-radius:14px;background:var(--blue);color:#fff;display:grid;place-items:center;font-weight:800;flex:none}
+.rule h3{font-size:17px;font-weight:800;margin-bottom:4px}.rule p{color:var(--sec);font-size:14.5px}
+.nf{text-align:center;padding:72px 24px;display:grid;justify-items:center;gap:14px}
+.nf .bigstar{width:120px;height:120px;animation:spin 30s linear infinite}
+body.rm .nf .bigstar,body.rm .mini-star{animation:none}
+.nf .code{font-size:14px;font-weight:700;letter-spacing:1.2px;color:var(--sec)}
+.cookie{position:fixed;z-index:55;bottom:calc(24px + env(safe-area-inset-bottom,0px));inset-inline-end:24px;width:min(420px,calc(100% - 32px));padding:22px;border-radius:26px}
+.cookie p{font-size:14px;margin-bottom:16px}
+.cookie .row{justify-content:flex-start;gap:10px}
+.cookie a{font-size:13px;font-weight:700;margin-inline-start:auto}
+.sk .shim,.shim{background:linear-gradient(90deg,rgba(255,255,255,.55),rgba(255,255,255,.95),rgba(255,255,255,.55));background-size:200% 100%;animation:shim 1.3s linear infinite}
+@keyframes shim{to{background-position:-200% 0}}
+body.rm .shim{animation:none}
+@media (prefers-reduced-motion:reduce){.shim,.nf .bigstar,.mini-star{animation:none}}
+.sk .cover{box-shadow:none;border:1px solid rgba(255,255,255,.9)}
+.sk .ttl{display:block;overflow:visible;margin:14px 2px 10px}
+.bar{display:block;height:14px;border-radius:7px;margin-bottom:8px}
+.sk .meta{height:32px}.sk .tags{height:26px}
+.skr{height:104px;border-radius:24px;border:1px solid #fff}
+.skp{height:148px;border-radius:24px;border:1px solid #fff}
+@media (max-width:900px){.ft .cols{grid-template-columns:1fr 1fr}.cookie{inset-inline-end:16px;bottom:calc(16px + env(safe-area-inset-bottom,0px))}}
+@media (max-width:480px){.ft .cols{grid-template-columns:1fr}.ft{padding:24px}}
+.toast{position:fixed;z-index:60;bottom:calc(24px + env(safe-area-inset-bottom,0px));left:50%;transform:translate(-50%,24px);opacity:0;pointer-events:none;background:var(--ink);color:#fff;padding:14px 22px;border-radius:24px;font-weight:600;font-size:14px;transition:all .35s cubic-bezier(.32,.72,0,1);max-width:calc(100% - 32px);box-shadow:0 12px 30px rgba(0,0,0,.35)}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+@media (max-width:1100px){.nav{display:none}.narrow{display:block}}
+@media (max-width:900px){
+ body[data-sb]{--sw:0px}
+ main{padding:88px 16px 40px}.panel{padding:22px;border-radius:26px}h1{font-size:27px}
+ .sb{width:290px;z-index:50;inset-inline-start:12px;top:84px;bottom:12px}
+ body[data-sb=collapsed] .sb{width:290px}
+ body[data-sb=collapsed] .si{justify-content:flex-start;padding:0 16px}
+ body[data-sb=expanded] .scrim{display:block;position:fixed;inset:0;z-index:45;background:rgba(8,20,70,.4)}
+ body[data-sb=collapsed] .sb,body[data-sb=hidden] .sb{transform:translateX(-120%);opacity:0;visibility:hidden}
+ .set{grid-template-columns:minmax(0,1fr)}.snav{display:flex;overflow-x:auto;overflow-y:hidden;scrollbar-width:none;padding:12px;gap:6px}.snav button{width:auto;white-space:nowrap;margin:0}
+ .g2{grid-template-columns:1fr}.top{padding-inline:12px;gap:8px}.btn.pub span{display:none}.btn.pub{padding:0;width:44px}
+ .stats{grid-template-columns:repeat(2,1fr)}.stats div:nth-child(3){border:0}
+ .pc{grid-template-columns:1fr}.dz{flex-wrap:wrap}.brand span{font-size:17px}
+}
+@media (max-width:480px){.brand span{display:none}.pr{margin-inline-start:0}}
+
+/* dark theme */
+:root[data-theme="dark"]{--ink:#EAF0FF;--sec:#B4BED6;--blue:#3B6FEE;--bt:#8FB0FF;--line:rgba(255,255,255,.14);--g1:#10307C;--g2:#07123A;--red:#FF7A6B;--pn:#141F40;color-scheme:dark}
+[data-theme=dark] .glass{background:linear-gradient(145deg,rgba(20,31,64,.88),rgba(14,22,46,.66));border-color:rgba(255,255,255,.13);box-shadow:0 14px 36px rgba(0,0,0,.45),inset 0 1px 0 rgba(255,255,255,.08)}
+[data-theme=dark] .glass.lt{background:linear-gradient(145deg,rgba(20,31,64,.76),rgba(14,22,46,.5))}
+[data-theme=dark] .gb{border-color:rgba(255,255,255,.18);background:linear-gradient(180deg,rgba(40,55,100,.95),rgba(28,40,78,.8));box-shadow:0 4px 10px rgba(0,0,0,.4)}
+[data-theme=dark] .gb:hover{box-shadow:0 8px 16px rgba(0,0,0,.5)}
+[data-theme=dark] .gb.on svg{fill:var(--bt);stroke:var(--bt)}
+[data-theme=dark] .dot{border-color:var(--pn)}
+[data-theme=dark] .btn.sec,[data-theme=dark] .btn.out,[data-theme=dark] .btn.danger{background:rgba(40,55,100,.85);border-color:rgba(255,255,255,.22)}
+[data-theme=dark] .btn.out{border-color:var(--bt)}
+[data-theme=dark] .btn.danger{border-color:var(--red)}
+[data-theme=dark] .btn.sec:hover{background:rgba(55,72,125,.95)}
+[data-theme=dark] .btn.dark{background:#EAF0FF;color:#0B1220}
+[data-theme=dark] .avt,[data-theme=dark] .co,[data-theme=dark] .slot .avt{background:#243A78;border-color:rgba(255,255,255,.25)}
+[data-theme=dark] .si:hover,[data-theme=dark] .snav button:hover{background:rgba(255,255,255,.1)}
+[data-theme=dark] .badge{background:rgba(255,255,255,.1);border-color:var(--line)}
+[data-theme=dark] .hash,[data-theme=dark] .date small{color:var(--bt)}
+[data-theme=dark] .promo,[data-theme=dark] .stats{background:rgba(255,255,255,.07);border-color:rgba(255,255,255,.12)}
+[data-theme=dark] .search{background:rgba(24,36,72,.9)}
+[data-theme=dark] .search input::placeholder{color:#8D99B5}
+[data-theme=dark] .chip,[data-theme=dark] .sel,[data-theme=dark] .seg{background:rgba(40,55,100,.85);border-color:rgba(255,255,255,.16)}
+[data-theme=dark] .chip:hover{background:rgba(55,72,125,.95)}
+[data-theme=dark] .chip[aria-pressed=true]{background:#EAF0FF;color:#0B1220}
+[data-theme=dark] .pill,[data-theme=dark] .cat{background:rgba(24,36,72,.82);border-color:var(--line)}
+[data-theme=dark] .empty .ei{background:rgba(255,255,255,.1)}
+[data-theme=dark] .pc,[data-theme=dark] .item,[data-theme=dark] .cl,[data-theme=dark] .box,[data-theme=dark] .rule{background:rgba(255,255,255,.07);border-color:rgba(255,255,255,.12)}
+[data-theme=dark] .slot,[data-theme=dark] .hdr-cover{background:rgba(59,111,238,.14);border-color:rgba(143,176,255,.55)}
+[data-theme=dark] .date{background:#1B2750}
+[data-theme=dark] .pr .big{background:#243A78;border-color:var(--pn);outline-color:var(--bt)}
+[data-theme=dark] .fld input,[data-theme=dark] .fld textarea{background:rgba(24,36,72,.9);border-color:rgba(255,255,255,.25)}
+[data-theme=dark] .fld input:focus,[data-theme=dark] .fld textarea:focus{border-color:var(--bt)}
+[data-theme=dark] .fld [aria-invalid=true]{border-color:var(--red)}
+[data-theme=dark] dialog{background:#1A2548;box-shadow:0 30px 80px rgba(0,0,0,.6)}
+[data-theme=dark] dialog::backdrop{background:rgba(2,6,23,.65)}
+[data-theme=dark] .ft a:hover,[data-theme=dark] .ft button.lk:hover{color:var(--bt)}
+[data-theme=dark] .toast{background:#25335F;border:1px solid rgba(255,255,255,.15)}
+[data-theme=dark] .sk .shim,[data-theme=dark] .shim{background:linear-gradient(90deg,rgba(255,255,255,.05),rgba(255,255,255,.14),rgba(255,255,255,.05));background-size:200% 100%}
+[data-theme=dark] .skr,[data-theme=dark] .skp,[data-theme=dark] .sk .cover{border-color:rgba(255,255,255,.1)}
+[data-theme=dark] .card:hover .cover{box-shadow:0 0 0 1px rgba(255,255,255,.1),0 16px 28px rgba(0,0,0,.5)}
+[data-theme=dark] .cover{box-shadow:0 0 0 1px rgba(255,255,255,.1)}
+[data-theme=dark] body[data-sb=expanded] .scrim{background:rgba(2,6,23,.6)}
+[data-theme=dark] :focus-visible{outline-color:var(--bt)}
+</style>
+</head>
+<body data-sb="expanded">
+<div id="app"></div>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<dialog id="dlg" aria-labelledby="dt"></dialog>
+<script>
+"use strict";
+const LOGO="data:image/png;base64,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";
+const ICONS={"moon": "<path d=\"M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z\"/>", "sun": "<circle cx=\"12\" cy=\"12\" r=\"4\"/><path d=\"M12 2.5v2M12 19.5v2M2.5 12h2M19.5 12h2M5.3 5.3l1.4 1.4M17.3 17.3l1.4 1.4M18.7 5.3l-1.4 1.4M6.7 17.3l-1.4 1.4\"/>", "home": "<path d=\"M3.5 11 12 3.8l8.5 7.2V20a1 1 0 0 1-1 1H15v-6H9v6H4.5a1 1 0 0 1-1-1z\"/>", "grid": "<rect x=\"3.5\" y=\"3.5\" width=\"7\" height=\"7\" rx=\"1.8\"/><rect x=\"13.5\" y=\"3.5\" width=\"7\" height=\"7\" rx=\"1.8\"/><rect x=\"3.5\" y=\"13.5\" width=\"7\" height=\"7\" rx=\"1.8\"/><rect x=\"13.5\" y=\"13.5\" width=\"7\" height=\"7\" rx=\"1.8\"/>", "users": "<circle cx=\"9\" cy=\"8\" r=\"3.4\"/><path d=\"M2.8 20c.4-3.6 3-5.6 6.2-5.6s5.8 2 6.2 5.6\"/><path d=\"M16 4.8a3.3 3.3 0 0 1 0 6.4M18 14.8c1.9.7 3 2.4 3.2 5.2\"/>", "brief": "<rect x=\"3\" y=\"7.5\" width=\"18\" height=\"12.5\" rx=\"2.4\"/><path d=\"M8.5 7.5V6a2 2 0 0 1 2-2h3a2 2 0 0 1 2 2v1.5M3 13h18\"/>", "cal": "<rect x=\"3.5\" y=\"5\" width=\"17\" height=\"15.5\" rx=\"2.6\"/><path d=\"M3.5 10h17M8 3v4M16 3v4\"/>", "bm": "<path d=\"M6.5 3.5h11a1 1 0 0 1 1 1V21l-6.5-4.6L5.5 21V4.5a1 1 0 0 1 1-1z\"/>", "heart": "<path d=\"M12 20.5s-8-4.9-8-11A4.6 4.6 0 0 1 12 7a4.6 4.6 0 0 1 8 2.5c0 6.1-8 11-8 11z\"/>", "chat": "<path d=\"M4 5.5h16v11H10l-5 4v-4H4z\"/>", "search": "<circle cx=\"11\" cy=\"11\" r=\"6.5\"/><path d=\"m20 20-4.2-4.2\"/>", "bell": "<path d=\"M6 16.5V11a6 6 0 0 1 12 0v5.5l1.8 1.8H4.2zM10 21a2 2 0 0 0 4 0\"/>", "chl": "<path d=\"m14.5 6-6 6 6 6\"/>", "chr": "<path d=\"m9.5 6 6 6-6 6\"/>", "chd": "<path d=\"m6 9.5 6 6 6-6\"/>", "menu": "<path d=\"M4 7h16M4 12h16M4 17h10\"/>", "plus": "<path d=\"M12 5v14M5 12h14\"/>", "check": "<path d=\"m5 12.5 4.5 4.5L19 7.5\"/>", "arrow": "<path d=\"M5 12h14m-5-5.5 5.5 5.5-5.5 5.5\"/>", "img": "<rect x=\"3.5\" y=\"4.5\" width=\"17\" height=\"15\" rx=\"2.6\"/><circle cx=\"9\" cy=\"10\" r=\"1.6\"/><path d=\"m4 17 5-4.5 3.5 3 3-2.5L20 16\"/>", "slider": "<path d=\"M4 8h9M17 8h3M4 16h3M11 16h9\"/><circle cx=\"15\" cy=\"8\" r=\"2\"/><circle cx=\"9\" cy=\"16\" r=\"2\"/>"};
+const COV={"daylo": "<defs><linearGradient id=\"d1\" x1=\"0\" y1=\"0\" x2=\"1\" y2=\"1\"><stop offset=\"0\" stop-color=\"#2F5BFF\"/><stop offset=\"1\" stop-color=\"#1A2FA6\"/></linearGradient></defs><rect width=\"300\" height=\"200\" fill=\"url(#d1)\"/><rect x=\"34\" y=\"34\" width=\"100\" height=\"190\" rx=\"22\" fill=\"#2A4CE6\" stroke=\"#0A1650\" stroke-width=\"5\"/><rect x=\"48\" y=\"60\" width=\"72\" height=\"8\" rx=\"4\" fill=\"#fff\" opacity=\".85\"/><rect x=\"48\" y=\"78\" width=\"52\" height=\"8\" rx=\"4\" fill=\"#fff\" opacity=\".5\"/><rect x=\"48\" y=\"104\" width=\"72\" height=\"44\" rx=\"10\" fill=\"#fff\" opacity=\".18\"/><rect x=\"150\" y=\"52\" width=\"116\" height=\"170\" rx=\"18\" fill=\"#1B3DD0\" stroke=\"#fff\" stroke-opacity=\".25\"/><text x=\"164\" y=\"80\" font-family=\"Inter\" font-size=\"11\" font-weight=\"700\" fill=\"#fff\">Spending</text><rect x=\"168\" y=\"138\" width=\"16\" height=\"30\" rx=\"4\" fill=\"#fff\" opacity=\".9\"/><rect x=\"192\" y=\"116\" width=\"16\" height=\"52\" rx=\"4\" fill=\"#fff\" opacity=\".9\"/><rect x=\"216\" y=\"96\" width=\"16\" height=\"72\" rx=\"4\" fill=\"#fff\"/><rect x=\"240\" y=\"126\" width=\"14\" height=\"42\" rx=\"4\" fill=\"#fff\" opacity=\".9\"/>", "najma": "<rect width=\"300\" height=\"200\" fill=\"#F2E8D8\"/><circle cx=\"150\" cy=\"58\" r=\"30\" fill=\"#7A4524\"/><circle cx=\"150\" cy=\"58\" r=\"13\" fill=\"#F2E8D8\"/><circle cx=\"150\" cy=\"58\" r=\"6\" fill=\"#7A4524\"/><text x=\"150\" y=\"120\" text-anchor=\"middle\" font-family=\"Inter\" font-size=\"36\" font-weight=\"700\" fill=\"#5B3418\">Najma</text><text x=\"150\" y=\"140\" text-anchor=\"middle\" font-family=\"Inter\" font-size=\"10\" font-weight=\"600\" letter-spacing=\"2\" fill=\"#7A4524\">SPECIALTY COFFEE</text>", "safar": "<defs><linearGradient id=\"s1\" x1=\"0\" y1=\"0\" x2=\"0\" y2=\"1\"><stop offset=\"0\" stop-color=\"#0E8A92\"/><stop offset=\"1\" stop-color=\"#0A4A60\"/></linearGradient><linearGradient id=\"s2\" x1=\"0\" y1=\"0\" x2=\"0\" y2=\"1\"><stop offset=\"0\" stop-color=\"#FFC27A\"/><stop offset=\"1\" stop-color=\"#FF8D4D\"/></linearGradient></defs><rect width=\"300\" height=\"200\" fill=\"url(#s1)\"/><rect x=\"78\" y=\"22\" width=\"144\" height=\"200\" rx=\"22\" fill=\"#fff\" stroke=\"#08202E\" stroke-width=\"5\"/><path d=\"M83 44a17 17 0 0 1 17-17h100a17 17 0 0 1 17 17v52H83z\" fill=\"url(#s2)\"/><circle cx=\"150\" cy=\"86\" r=\"22\" fill=\"#FFE2B8\" opacity=\".8\"/><text x=\"96\" y=\"122\" font-family=\"Inter\" font-size=\"12\" font-weight=\"700\" fill=\"#0B1220\">Cairo to Dahab</text><rect x=\"96\" y=\"132\" width=\"108\" height=\"22\" rx=\"8\" fill=\"#0E8A92\"/><rect x=\"96\" y=\"164\" width=\"108\" height=\"6\" rx=\"3\" fill=\"#0B1220\" opacity=\".15\"/>", "kit": "<rect width=\"300\" height=\"200\" fill=\"#0E1524\"/><text x=\"26\" y=\"82\" font-family=\"JetBrains Mono, monospace\" font-size=\"13\" fill=\"#6EA8FF\">$ <tspan fill=\"#E6EDF7\">npm i arabic-fonts-kit</tspan></text><text x=\"26\" y=\"110\" font-family=\"JetBrains Mono, monospace\" font-size=\"13\" fill=\"#9AA7BD\">added 1 package in 2s</text><text x=\"26\" y=\"138\" font-family=\"JetBrains Mono, monospace\" font-size=\"13\" fill=\"#FFC857\">1.3K stars, MIT license</text>", "task": "<rect width=\"300\" height=\"200\" fill=\"#0E1524\"/><text x=\"26\" y=\"78\" font-family=\"JetBrains Mono, monospace\" font-size=\"12.5\" fill=\"#E6EDF7\"><tspan fill=\"#C792EA\">const</tspan> board = <tspan fill=\"#C792EA\">await</tspan></text><text x=\"26\" y=\"100\" font-family=\"JetBrains Mono, monospace\" font-size=\"12.5\" fill=\"#E6EDF7\">  api.get(<tspan fill=\"#8BE9A8\">'/projects/taskflow'</tspan>)</text><text x=\"26\" y=\"126\" font-family=\"JetBrains Mono, monospace\" font-size=\"12.5\" fill=\"#6EA8FF\">export default Board</text><text x=\"26\" y=\"152\" font-family=\"JetBrains Mono, monospace\" font-size=\"12.5\" fill=\"#8BE9A8\">// 98 Lighthouse, 12 ms API</text>", "bayt": "<rect width=\"300\" height=\"200\" fill=\"#E3EAFF\"/><rect x=\"34\" y=\"30\" width=\"232\" height=\"190\" rx=\"16\" fill=\"#fff\"/><rect x=\"34\" y=\"30\" width=\"232\" height=\"24\" rx=\"16\" fill=\"#F1F4FB\"/><circle cx=\"50\" cy=\"42\" r=\"3.5\" fill=\"#FF6B6B\"/><circle cx=\"62\" cy=\"42\" r=\"3.5\" fill=\"#FFC857\"/><circle cx=\"74\" cy=\"42\" r=\"3.5\" fill=\"#4ADE80\"/><rect x=\"46\" y=\"64\" width=\"208\" height=\"64\" rx=\"12\" fill=\"#1752D2\"/><text x=\"58\" y=\"88\" font-family=\"Inter\" font-size=\"12\" font-weight=\"700\" fill=\"#fff\">Find your next home</text><text x=\"58\" y=\"104\" font-family=\"Inter\" font-size=\"12\" font-weight=\"700\" fill=\"#fff\">in Egypt</text><rect x=\"58\" y=\"112\" width=\"52\" height=\"8\" rx=\"4\" fill=\"#fff\" opacity=\".35\"/><rect x=\"46\" y=\"138\" width=\"64\" height=\"50\" rx=\"9\" fill=\"#DCE6FF\"/><rect x=\"118\" y=\"138\" width=\"64\" height=\"50\" rx=\"9\" fill=\"#DCE6FF\"/><rect x=\"190\" y=\"138\" width=\"64\" height=\"50\" rx=\"9\" fill=\"#DCE6FF\"/>", "souq": "<rect width=\"300\" height=\"200\" fill=\"#EEF1F7\"/><g transform=\"translate(0 14)\"><rect x=\"26\" y=\"30\" width=\"248\" height=\"190\" rx=\"16\" fill=\"#1752D2\"/><text x=\"42\" y=\"54\" font-family=\"Inter\" font-size=\"11\" font-weight=\"700\" fill=\"#fff\">Weekly revenue</text><rect x=\"42\" y=\"64\" width=\"68\" height=\"44\" rx=\"8\" fill=\"#fff\"/><text x=\"50\" y=\"80\" font-family=\"Inter\" font-size=\"8\" fill=\"#0B1220\" opacity=\".6\">Orders</text><text x=\"50\" y=\"98\" font-family=\"Inter\" font-size=\"13\" font-weight=\"700\" fill=\"#0B1220\">1,284</text><rect x=\"118\" y=\"64\" width=\"68\" height=\"44\" rx=\"8\" fill=\"#fff\"/><text x=\"126\" y=\"80\" font-family=\"Inter\" font-size=\"8\" fill=\"#0B1220\" opacity=\".6\">Revenue</text><text x=\"126\" y=\"98\" font-family=\"Inter\" font-size=\"13\" font-weight=\"700\" fill=\"#0B1220\">EGP 92K</text><rect x=\"194\" y=\"64\" width=\"68\" height=\"44\" rx=\"8\" fill=\"#fff\"/><text x=\"202\" y=\"80\" font-family=\"Inter\" font-size=\"8\" fill=\"#0B1220\" opacity=\".6\">Returns</text><text x=\"202\" y=\"98\" font-family=\"Inter\" font-size=\"13\" font-weight=\"700\" fill=\"#0B1220\">2.1%</text><rect x=\"44\" y=\"150\" width=\"22\" height=\"40\" rx=\"4\" fill=\"#fff\" opacity=\".9\"/><rect x=\"76\" y=\"136\" width=\"22\" height=\"54\" rx=\"4\" fill=\"#fff\" opacity=\".9\"/><rect x=\"108\" y=\"122\" width=\"22\" height=\"68\" rx=\"4\" fill=\"#fff\"/><rect x=\"140\" y=\"140\" width=\"22\" height=\"50\" rx=\"4\" fill=\"#fff\" opacity=\".9\"/><rect x=\"172\" y=\"128\" width=\"22\" height=\"62\" rx=\"4\" fill=\"#fff\" opacity=\".9\"/><rect x=\"204\" y=\"116\" width=\"22\" height=\"74\" rx=\"4\" fill=\"#fff\"/></g>", "nile": "<rect width=\"300\" height=\"200\" fill=\"#FBDDE9\"/><circle cx=\"150\" cy=\"92\" r=\"66\" fill=\"#F06BAA\"/><circle cx=\"178\" cy=\"66\" r=\"24\" fill=\"#FFD966\"/><path d=\"M84 200v-30a66 62 0 0 1 132 0v30z\" fill=\"#1752D2\"/><rect x=\"132\" y=\"150\" width=\"28\" height=\"50\" fill=\"#0F3FB0\"/>", "nuqta": "<rect width=\"300\" height=\"200\" fill=\"#F15A35\"/><circle cx=\"256\" cy=\"52\" r=\"22\" fill=\"#222\"/><text x=\"278\" y=\"34\" text-anchor=\"end\" font-family=\"Inter\" font-size=\"10\" font-weight=\"800\" fill=\"#222\">NUQTA</text><text x=\"150\" y=\"140\" text-anchor=\"middle\" font-family=\"Inter\" font-size=\"84\" font-weight=\"800\" fill=\"#1F2A1F\">\u0646\u0642\u0637\u0629</text><text x=\"22\" y=\"182\" font-family=\"Inter\" font-size=\"8\" font-weight=\"700\" fill=\"#222\">A NEW POINT OF VIEW</text>", "huroof": "<rect width=\"300\" height=\"200\" fill=\"#EAE4D8\"/><text x=\"278\" y=\"34\" text-anchor=\"end\" font-family=\"Inter\" font-size=\"8.5\" font-weight=\"700\" fill=\"#222\">LETTERS FROM OUR STREETS</text><rect x=\"22\" y=\"66\" width=\"256\" height=\"1.5\" fill=\"#222\" opacity=\".5\"/><rect x=\"22\" y=\"150\" width=\"256\" height=\"1.5\" fill=\"#222\" opacity=\".5\"/><text x=\"150\" y=\"136\" text-anchor=\"middle\" font-family=\"Inter\" font-size=\"76\" font-weight=\"800\" fill=\"#2D4A32\">\u062d\u0631\u0648\u0641</text><text x=\"22\" y=\"182\" font-family=\"Inter\" font-size=\"8\" font-weight=\"700\" fill=\"#222\">CAIRO / AMMAN / BEIRUT</text>", "lines": "<rect width=\"300\" height=\"200\" fill=\"#1B3CCF\"/><path d=\"M200 0h20l-84 200h-20z\" fill=\"#fff\" opacity=\".4\"/><path d=\"M240 0h20l-84 200h-20z\" fill=\"#fff\" opacity=\".4\"/><path d=\"M280 0h20l-84 200h-20z\" fill=\"#fff\" opacity=\".4\"/><text x=\"22\" y=\"90\" font-family=\"Inter\" font-size=\"32\" font-weight=\"800\" fill=\"#fff\">BETWEEN</text><text x=\"22\" y=\"126\" font-family=\"Inter\" font-size=\"32\" font-weight=\"800\" fill=\"#fff\">THE LINES</text><text x=\"22\" y=\"182\" font-family=\"Inter\" font-size=\"8\" font-weight=\"700\" fill=\"#fff\">A TYPOGRAPHIC EXPLORATION</text>", "ritual": "<rect width=\"300\" height=\"200\" fill=\"#F2C744\"/><text x=\"22\" y=\"66\" font-family=\"Inter\" font-size=\"30\" font-weight=\"800\" fill=\"#222\">EVERYDAY</text><text x=\"22\" y=\"98\" font-family=\"Inter\" font-size=\"30\" font-weight=\"800\" fill=\"#222\">RITUALS</text><circle cx=\"262\" cy=\"136\" r=\"20\" fill=\"none\" stroke=\"#C9552F\" stroke-width=\"9\"/><rect x=\"170\" y=\"104\" width=\"82\" height=\"86\" rx=\"30\" fill=\"#D9663A\"/><ellipse cx=\"211\" cy=\"106\" rx=\"38\" ry=\"9\" fill=\"#8A3A1E\"/>", "motion": "<rect width=\"300\" height=\"200\" fill=\"#1B1464\"/><circle cx=\"150\" cy=\"100\" r=\"80\" fill=\"none\" stroke=\"#7C6BFF\" stroke-width=\"3\"/><circle cx=\"150\" cy=\"100\" r=\"57\" fill=\"none\" stroke=\"#FF6BD6\" stroke-width=\"3\"/><circle cx=\"150\" cy=\"100\" r=\"34\" fill=\"none\" stroke=\"#FFC857\" stroke-width=\"3\"/><path d=\"M142 84l26 16-26 16z\" fill=\"#fff\"/>", "api": "<rect width=\"300\" height=\"200\" fill=\"#0E1524\"/><g transform=\"translate(0 18)\"><text x=\"24\" y=\"52\" font-family=\"JetBrains Mono, monospace\" font-size=\"13\" fill=\"#6EA8FF\">GET <tspan fill=\"#E6EDF7\">/v1/products</tspan></text><text x=\"24\" y=\"86\" font-family=\"JetBrains Mono, monospace\" font-size=\"13\" fill=\"#E6EDF7\">{ <tspan fill=\"#8BE9A8\">\"status\"</tspan>: <tspan fill=\"#FFC857\">200</tspan>,</text><text x=\"24\" y=\"108\" font-family=\"JetBrains Mono, monospace\" font-size=\"13\" fill=\"#E6EDF7\">  <tspan fill=\"#8BE9A8\">\"items\"</tspan>: <tspan fill=\"#FFC857\">48</tspan>,</text><text x=\"24\" y=\"130\" font-family=\"JetBrains Mono, monospace\" font-size=\"13\" fill=\"#E6EDF7\">  <tspan fill=\"#8BE9A8\">\"ms\"</tspan>: <tspan fill=\"#FFC857\">11</tspan> }</text></g>", "comps": "<rect width=\"300\" height=\"200\" fill=\"#EEF1F7\"/><g transform=\"translate(0 14) scale(1 .93)\"><rect x=\"26\" y=\"30\" width=\"116\" height=\"40\" rx=\"20\" fill=\"#1752D2\"/><text x=\"84\" y=\"55\" text-anchor=\"middle\" font-family=\"Inter\" font-size=\"13\" font-weight=\"700\" fill=\"#fff\">Button</text><rect x=\"158\" y=\"30\" width=\"116\" height=\"40\" rx=\"20\" fill=\"#fff\" stroke=\"#1752D2\" stroke-width=\"2\"/><rect x=\"26\" y=\"88\" width=\"248\" height=\"40\" rx=\"12\" fill=\"#fff\" stroke=\"#0B1220\" stroke-opacity=\".2\"/><text x=\"40\" y=\"113\" font-family=\"Inter\" font-size=\"12\" fill=\"#0B1220\">Input field</text><rect x=\"26\" y=\"146\" width=\"52\" height=\"30\" rx=\"15\" fill=\"#1752D2\"/><circle cx=\"63\" cy=\"161\" r=\"12\" fill=\"#fff\"/><rect x=\"96\" y=\"146\" width=\"178\" height=\"46\" rx=\"14\" fill=\"#fff\"/><rect x=\"108\" y=\"158\" width=\"90\" height=\"8\" rx=\"4\" fill=\"#0B1220\" opacity=\".7\"/><rect x=\"108\" y=\"174\" width=\"60\" height=\"8\" rx=\"4\" fill=\"#0B1220\" opacity=\".3\"/></g>", "chat": "<rect width=\"300\" height=\"200\" fill=\"#E6EEFF\"/><g transform=\"translate(0 18)\"><rect x=\"24\" y=\"28\" width=\"150\" height=\"38\" rx=\"16\" fill=\"#fff\"/><rect x=\"38\" y=\"42\" width=\"100\" height=\"8\" rx=\"4\" fill=\"#0B1220\" opacity=\".7\"/><rect x=\"126\" y=\"80\" width=\"150\" height=\"38\" rx=\"16\" fill=\"#1752D2\"/><rect x=\"140\" y=\"94\" width=\"100\" height=\"8\" rx=\"4\" fill=\"#fff\"/><rect x=\"24\" y=\"132\" width=\"150\" height=\"38\" rx=\"16\" fill=\"#fff\"/><rect x=\"38\" y=\"146\" width=\"70\" height=\"8\" rx=\"4\" fill=\"#0B1220\" opacity=\".7\"/></g>", "rtl": "<rect width=\"300\" height=\"200\" fill=\"#0E1524\"/><text x=\"24\" y=\"72\" font-family=\"JetBrains Mono, monospace\" font-size=\"13\" fill=\"#C792EA\">&lt;html <tspan fill=\"#6EA8FF\">dir</tspan>=<tspan fill=\"#8BE9A8\">\"rtl\"</tspan>&gt;</text><text x=\"276\" y=\"120\" text-anchor=\"end\" font-family=\"Inter\" font-size=\"30\" font-weight=\"700\" fill=\"#fff\">\u0645\u0631\u062d\u0628\u0627 \u0628\u0627\u0644\u0639\u0627\u0644\u0645</text><text x=\"276\" y=\"154\" text-anchor=\"end\" font-family=\"JetBrains Mono, monospace\" font-size=\"12\" fill=\"#FFC857\">margin-inline-start</text>"};
+const $=(s,r=document)=>r.querySelector(s),$$=(s,r=document)=>[...r.querySelectorAll(s)];
+const esc=s=>String(s).replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+const ARW=["arrow","chl","chr"];
+const ic=(n,s=20,sw=1.9)=>`<svg class="ic" width="${s}" height="${s}" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="${sw}" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${ICONS[n]}</svg>`;
+const fmt=n=>n>=1000?(n/1000).toFixed(1).replace(/\.0$/,"")+"K":String(n);
+/* ---------- translations: key, en, ar, zh, tr, de ---------- */
+const LANGS=["en","ar","zh","tr","de"],LN={en:"English",ar:"العربية",zh:"中文",tr:"Türkçe",de:"Deutsch"},HL={en:"en",ar:"ar",zh:"zh-CN",tr:"tr",de:"de"};
+const TR={en:{},ar:{},zh:{},tr:{},de:{}};
+const RK=(k,en,ar,zh,tr,de)=>{TR.en[k]=en;TR.ar[k]=ar;TR.zh[k]=zh;TR.tr[k]=tr;TR.de[k]=de};
+const R=(en,ar,zh,tr,de)=>RK(en,en,ar,zh,tr,de);
+R("Home","الرئيسية","首页","Ana sayfa","Startseite");
+R("Designers works","أعمال المصممين","设计师作品","Tasarımcı çalışmaları","Designer-Arbeiten");
+R("Developers works","أعمال المطورين","开发者作品","Geliştirici çalışmaları","Entwickler-Arbeiten");
+R("Profile","الملف الشخصي","个人主页","Profil","Profil");
+R("Settings","الإعدادات","设置","Ayarlar","Einstellungen");
+R("Publish project","انشر مشروعًا","发布项目","Proje yayınla","Projekt veröffentlichen");
+R("Explore work","استكشف الأعمال","探索作品","Çalışmaları keşfet","Arbeiten entdecken");
+R("Designers","المصممون","设计师","Tasarımcılar","Designer");
+R("Opportunities","الفرص","机会","Fırsatlar","Chancen");
+R("Events","الفعاليات","活动","Etkinlikler","Events");
+R("Saved collections","المجموعات المحفوظة","已保存的收藏","Kayıtlı koleksiyonlar","Gespeicherte Sammlungen");
+R("Your creative space","مساحتك الإبداعية","你的创意空间","Yaratıcı alanın","Dein kreativer Raum");
+R("Your communities","مجتمعاتك","你的社区","Topluluklarım","Deine Communities");
+R("Pages","الصفحات","页面","Sayfalar","Seiten");
+R("Brand & identity","الهوية والعلامات","品牌与标识","Marka ve kimlik","Marke & Identität");
+R("Arabic typography","الخط العربي","阿拉伯文字体","Arap tipografisi","Arabische Typografie");
+R("Product design","تصميم المنتجات","产品设计","Ürün tasarımı","Produktdesign");
+R("Better, together.","أقوى معًا","携手共进","Birlikte daha iyi.","Gemeinsam besser.");
+R("A space for Arab creativity to connect and grow.","مساحة للإبداع العربي ليتواصل وينمو","一个让阿拉伯创意彼此连接、共同成长的空间。","Arap yaratıcılığının buluşup büyüdüğü bir alan.","Ein Raum, in dem arabische Kreativität zusammenfindet und wächst.");
+R("About the community","عن المجتمع","关于社区","Topluluk hakkında","Über die Community");
+R("Search projects, designers and developers","ابحث عن مشاريع ومصممين ومطورين","搜索项目、设计师和开发者","Proje, tasarımcı ve geliştirici ara","Projekte, Designer und Entwickler suchen");
+R("Search","بحث","搜索","Ara","Suche");
+R("For you","لك","猜你喜欢","Sana özel","Für dich");
+R("Following","المتابَعون","关注","Takip edilen","Folge ich");
+RK("FollowTab","Following","المتابَعون","已关注","Takip ettiklerin","Folge ich");
+RK("FollowingBtn","Following","تتابعه","已关注","Takip ediliyor","Gefolgt");
+R("Recommended","موصى به","推荐","Önerilen","Empfohlen");
+R("Recommended for you","موصى به لك","为你推荐","Senin için önerilenler","Für dich empfohlen");
+R("Sort","الترتيب","排序","Sırala","Sortieren");
+R("Most appreciated","الأكثر إعجابًا","最受欢迎","En çok beğenilen","Am meisten geschätzt");
+R("Newest","الأحدث","最新","En yeni","Neueste");
+R("Most discussed","الأكثر نقاشًا","讨论最多","En çok tartışılan","Meistdiskutiert");
+R("Filters","تصفية","筛选","Filtreler","Filter");
+R("Liked by me","أعجبتني","我点赞的","Beğendiklerim","Von mir gemocht");
+R("Saved by me","محفوظاتي","我收藏的","Kaydettiklerim","Von mir gespeichert");
+R("Show more projects","عرض المزيد من المشاريع","显示更多项目","Daha fazla proje göster","Mehr Projekte anzeigen");
+R("Personalize your feed","خصّص خلاصتك","个性化你的推荐","Akışını kişiselleştir","Feed anpassen");
+R("Your feed will adapt to what you appreciate.","ستتكيّف خلاصتك مع ما يعجبك","你的推荐会根据你的喜好调整。","Akışın, beğendiklerine göre şekillenecek.","Dein Feed passt sich an das an, was dir gefällt.");
+R("Creators to follow","مبدعون يستحقون المتابعة","值得关注的创作者","Takip edilecek yaratıcılar","Creator zum Folgen");
+R("See all creators","عرض كل المبدعين","查看全部创作者","Tüm yaratıcıları gör","Alle Creator ansehen");
+R("Follow","تابع","关注","Takip et","Folgen");
+R("Cover image","صورة الغلاف","封面图片","Kapak görseli","Titelbild");
+R("All","الكل","全部","Tümü","Alle");
+R("UI/UX","تصميم الواجهات","UI/UX","UI/UX","UI/UX");
+R("Branding","الهوية البصرية","品牌设计","Markalama","Branding");
+R("Typography","الخطوط","字体排印","Tipografi","Typografie");
+R("Illustration","الرسم","插画","İllüstrasyon","Illustration");
+R("Poster design","تصميم الملصقات","海报设计","Poster tasarımı","Plakatdesign");
+R("Motion","الحركة","动效","Hareket","Motion");
+R("Web","الويب","网页","Web","Web");
+R("Web development","تطوير الويب","网页开发","Web geliştirme","Webentwicklung");
+R("Mobile apps","تطبيقات الجوال","移动应用","Mobil uygulamalar","Mobile Apps");
+R("Backend","الخلفية البرمجية","后端","Arka uç","Backend");
+R("Open source","المصادر المفتوحة","开源","Açık kaynak","Open Source");
+R("Design systems","أنظمة التصميم","设计系统","Tasarım sistemleri","Designsysteme");
+R("AI","الذكاء الاصطناعي","人工智能","Yapay zekâ","KI");
+R("UI/UX design","تصميم واجهات","UI/UX 设计","UI/UX tasarımı","UI/UX-Design");
+R("Art direction","الإخراج الفني","艺术指导","Sanat yönetmenliği","Art Direction");
+R("Development","التطوير","开发","Geliştirme","Entwicklung");
+R("Mobile app","تطبيق جوال","移动应用","Mobil uygulama","Mobile App");
+R("Web design","تصميم الويب","网页设计","Web tasarımı","Webdesign");
+R("Fintech","التقنية المالية","金融科技","Fintek","Fintech");
+R("Identity","هوية","标识","Kimlik","Identität");
+R("Arabic type","خط عربي","阿拉伯文字体","Arapça yazı","Arabische Schrift");
+R("Lettering","الخط اليدوي","手绘字体","El yazısı","Lettering");
+R("Packaging","التغليف","包装","Ambalaj","Verpackung");
+R("Poster","ملصق","海报","Poster","Poster");
+R("Print","طباعة","印刷","Baskı","Druck");
+R("Series","سلسلة","系列","Seri","Serie");
+R("Dashboard","لوحة تحكم","仪表盘","Gösterge paneli","Dashboard");
+R("Photo","تصوير","摄影","Fotoğraf","Foto");
+R("Loop","تكرار","循环","Döngü","Loop");
+R("Landing","صفحة هبوط","落地页","Açılış sayfası","Landingpage");
+R("Fresh projects from Arab designers, every day.","مشاريع جديدة من مصممين عرب كل يوم","来自阿拉伯设计师的新鲜作品，每天更新。","Arap tasarımcılardan her gün yeni projeler.","Jeden Tag neue Projekte arabischer Designer.");
+R("Real products, tools and open source from Arab developers.","منتجات وأدوات ومشاريع مفتوحة المصدر من مطورين عرب","来自阿拉伯开发者的真实产品、工具和开源项目。","Arap geliştiricilerden gerçek ürünler, araçlar ve açık kaynak projeler.","Echte Produkte, Tools und Open Source von arabischen Entwicklern.");
+R("{n} projects","{n} مشروع","{n} 个项目","{n} proje","{n} Projekte");
+R("No projects match","لا توجد مشاريع مطابقة","没有匹配的项目","Eşleşen proje yok","Keine passenden Projekte");
+R("Try another filter or clear your search.","جرّب تصفية أخرى أو امسح البحث","试试其他筛选条件，或清除搜索。","Başka bir filtre dene ya da aramayı temizle.","Probiere einen anderen Filter oder lösche die Suche.");
+R("Clear filters","مسح التصفية","清除筛选","Filtreleri temizle","Filter zurücksetzen");
+R("Explore all work","استكشف كل الأعمال","探索全部作品","Tüm çalışmaları keşfet","Alle Arbeiten entdecken");
+R("Discover projects from designers and developers across the Arab world.","اكتشف مشاريع المصممين والمطورين من أنحاء العالم العربي","发现来自阿拉伯世界各地设计师和开发者的项目。","Arap dünyasının dört bir yanından tasarımcı ve geliştirici projelerini keşfet.","Projekte von Designern und Entwicklern aus der arabischen Welt.");
+R("Meet the community","تعرّف على المجتمع","认识社区成员","Toplulukla tanış","Lerne die Community kennen");
+R("Designers and developers worth following.","مصممون ومطورون يستحقون المتابعة","值得关注的设计师和开发者。","Takip etmeye değer tasarımcılar ve geliştiriciler.","Designer und Entwickler, denen man folgen sollte.");
+R("Design","تصميم","设计","Tasarım","Design");
+R("Dev","تطوير","开发","Geliştirme","Entwicklung");
+R("Brand designer","مصمم هوية","品牌设计师","Marka tasarımcısı","Markendesigner");
+R("Mobile developer","مطور تطبيقات جوال","移动开发者","Mobil geliştirici","Mobile-Entwickler");
+R("Frontend developer","مطور واجهات أمامية","前端开发者","Önyüz geliştirici","Frontend-Entwickler");
+R("Typographer","مصمم خطوط","字体设计师","Tipograf","Typograf");
+R("Product designer","مصمم منتجات","产品设计师","Ürün tasarımcısı","Produktdesigner");
+R("Illustrator","رسام","插画师","İllüstratör","Illustrator");
+R("Backend developer","مطور خلفية","后端开发者","Arka uç geliştirici","Backend-Entwickler");
+R("Design engineer","مهندس تصميم","设计工程师","Tasarım mühendisi","Design Engineer");
+R("Visual identity","هوية بصرية","视觉识别","Görsel kimlik","Visuelle Identität");
+R("Flutter apps","تطبيقات Flutter","Flutter 应用","Flutter uygulamaları","Flutter-Apps");
+R("React, design systems","React وأنظمة التصميم","React 与设计系统","React, tasarım sistemleri","React, Designsysteme");
+R("Editorial","تحريري","编辑设计","Editoryal","Editorial");
+R("APIs","واجهات برمجية","接口","API’ler","APIs");
+R("Open roles","الوظائف المتاحة","开放职位","Açık pozisyonlar","Offene Stellen");
+R("Great teams are looking for creative minds like yours.","فرق رائعة تبحث عن عقول مبدعة مثلك","优秀的团队正在寻找像你一样有创意的人。","Harika ekipler senin gibi yaratıcı zihinler arıyor.","Großartige Teams suchen kreative Köpfe wie dich.");
+R("Remote","عن بُعد","远程","Uzaktan","Remote");
+R("Full-time","دوام كامل","全职","Tam zamanlı","Vollzeit");
+R("Freelance","عمل حر","自由职业","Serbest","Freelance");
+R("Senior product designer","مصمم منتجات أول","高级产品设计师","Kıdemli ürün tasarımcısı","Senior-Produktdesigner");
+R("Arabic type designer","مصمم خطوط عربية","阿拉伯文字体设计师","Arapça yazı tasarımcısı","Designer für arabische Schrift");
+R("Flutter developer","مطور Flutter","Flutter 开发者","Flutter geliştirici","Flutter-Entwickler");
+R("Motion designer","مصمم حركة","动效设计师","Hareket tasarımcısı","Motion Designer");
+R("UX researcher","باحث تجربة المستخدم","用户体验研究员","UX araştırmacısı","UX-Researcher");
+R("Backend engineer","مهندس خلفية","后端工程师","Arka uç mühendisi","Backend-Ingenieur");
+R("Design systems engineer","مهندس أنظمة التصميم","设计系统工程师","Tasarım sistemleri mühendisi","Designsystem-Ingenieur");
+R("Art director","مدير فني","艺术总监","Sanat yönetmeni","Art Director");
+R("Mobile UI designer","مصمم واجهات جوال","移动 UI 设计师","Mobil arayüz tasarımcısı","Mobile-UI-Designer");
+R("Cairo, Egypt","القاهرة، مصر","埃及开罗","Kahire, Mısır","Kairo, Ägypten");
+R("Dubai, UAE","دبي، الإمارات","阿联酋迪拜","Dubai, BAE","Dubai, VAE");
+R("Beirut, Lebanon","بيروت، لبنان","黎巴嫩贝鲁特","Beyrut, Lübnan","Beirut, Libanon");
+R("Riyadh, KSA","الرياض، السعودية","沙特利雅得","Riyad, Suudi Arabistan","Riad, Saudi-Arabien");
+R("View role","عرض الوظيفة","查看职位","Pozisyonu gör","Stelle ansehen");
+R("The role page opens here.","تفتح صفحة الوظيفة هنا","这里将打开职位详情页。","Pozisyon sayfası burada açılır.","Hier öffnet sich die Stellenseite.");
+R("Save role","احفظ الوظيفة","收藏职位","Pozisyonu kaydet","Stelle speichern");
+R("Community events","فعاليات المجتمع","社区活动","Topluluk etkinlikleri","Community-Events");
+R("Talks, workshops and meetups, online and in person.","محاضرات وورش ولقاءات، عبر الإنترنت وحضوريًا","讲座、工作坊和聚会，线上线下均可参加。","Konuşmalar, atölyeler ve buluşmalar; çevrimiçi ve yüz yüze.","Vorträge, Workshops und Treffen – online und vor Ort.");
+R("DEC","ديسمبر","12月","ARA","DEZ");
+R("JAN","يناير","1月","OCA","JAN");
+R("Live talk","محاضرة مباشرة","直播讲座","Canlı konuşma","Live-Vortrag");
+R("Workshop","ورشة عمل","工作坊","Atölye","Workshop");
+R("Meetup","لقاء","线下聚会","Buluşma","Meetup");
+R("Arabic type, new possibilities","الخط العربي وإمكانات جديدة","阿拉伯文字体的新可能","Arap tipografisinde yeni olanaklar","Arabische Schrift, neue Möglichkeiten");
+R("Portfolio reviews with senior designers","مراجعة أعمالك مع مصممين خبراء","与资深设计师一起评审作品集","Kıdemli tasarımcılarla portfolyo incelemeleri","Portfolio-Reviews mit Senior-Designern");
+R("Design systems in Arabic","أنظمة التصميم بالعربية","阿拉伯语设计系统","Arapça tasarım sistemleri","Designsysteme auf Arabisch");
+R("From idea to launch","من الفكرة إلى الإطلاق","从创意到上线","Fikirden lansmana","Von der Idee zum Launch");
+R("Cairo creative breakfast","فطور القاهرة الإبداعي","开罗创意早餐会","Kahire yaratıcı kahvaltısı","Kreativ-Frühstück in Kairo");
+R("A conversation on culture, craft, and the next wave.","حوار عن الثقافة والحرفة والموجة القادمة","围绕文化、工艺与下一波浪潮的对话。","Kültür, zanaat ve bir sonraki dalga üzerine bir sohbet.","Ein Gespräch über Kultur, Handwerk und die nächste Welle.");
+R("Bring your case study and leave with a clear plan.","أحضر دراسة حالتك واخرج بخطة واضحة","带上你的案例研究，带走清晰的行动计划。","Vaka çalışmanı getir, net bir planla ayrıl.","Bring deine Case Study mit und geh mit einem klaren Plan.");
+R("RTL, typography and tokens from teams that ship.","الكتابة من اليمين لليسار والخطوط والمتغيرات من فرق تنجز فعلًا","来自一线团队的 RTL、字体排印与设计令牌实践。","Ürün çıkaran ekiplerden RTL, tipografi ve tasarım belirteçleri.","RTL, Typografie und Design-Tokens von Teams, die liefern.");
+R("Three founders share how they shipped their first product.","ثلاثة مؤسسين يحكون كيف أطلقوا أول منتج لهم","三位创始人分享他们如何发布第一款产品。","Üç kurucu ilk ürünlerini nasıl yayınladıklarını anlatıyor.","Drei Gründer erzählen, wie sie ihr erstes Produkt gelauncht haben.");
+R("Coffee, sketchbooks and good company.","قهوة ودفاتر رسم وصحبة طيبة","咖啡、速写本和好伙伴。","Kahve, eskiz defterleri ve güzel bir ortam.","Kaffee, Skizzenbücher und gute Gesellschaft.");
+R("Online · 7:00 PM GST · Free to join","عبر الإنترنت · 7:00 م بتوقيت الخليج · مجاني","线上 · 海湾时间 19:00 · 免费参加","Çevrimiçi · 19:00 GST · Ücretsiz katılım","Online · 19:00 Uhr GST · Kostenlose Teilnahme");
+R("Online · 6:00 PM GST · 40 seats","عبر الإنترنت · 6:00 م بتوقيت الخليج · 40 مقعدًا","线上 · 海湾时间 18:00 · 40 个名额","Çevrimiçi · 18:00 GST · 40 kontenjan","Online · 18:00 Uhr GST · 40 Plätze");
+R("Cairo · 6:30 PM EET · Free to join","القاهرة · 6:30 م بتوقيت شرق أوروبا · مجاني","开罗 · 东欧时间 18:30 · 免费参加","Kahire · 18:30 EET · Ücretsiz katılım","Kairo · 18:30 Uhr EET · Kostenlose Teilnahme");
+R("Online · 8:00 PM GST · Free to join","عبر الإنترنت · 8:00 م بتوقيت الخليج · مجاني","线上 · 海湾时间 20:00 · 免费参加","Çevrimiçi · 20:00 GST · Ücretsiz katılım","Online · 20:00 Uhr GST · Kostenlose Teilnahme");
+R("Cairo · 10:00 AM EET · 30 seats","القاهرة · 10:00 ص بتوقيت شرق أوروبا · 30 مقعدًا","开罗 · 东欧时间 10:00 · 30 个名额","Kahire · 10:00 EET · 30 kontenjan","Kairo · 10:00 Uhr EET · 30 Plätze");
+R("Save your seat","احجز مقعدك","预留座位","Yerini ayırt","Platz sichern");
+R("Seat saved","تم حجز المقعد","已预留","Yer ayrıldı","Platz gesichert");
+R("Your seat is saved","تم حجز مقعدك","座位已为你预留","Yerin ayrıldı","Dein Platz ist gesichert");
+R("Seat released","تم إلغاء الحجز","已取消预留","Yer iptal edildi","Platz freigegeben");
+R("New collection","مجموعة جديدة","新建收藏","Yeni koleksiyon","Neue Sammlung");
+R("Collection created.","تم إنشاء المجموعة","收藏已创建。","Koleksiyon oluşturuldu.","Sammlung erstellt.");
+R("Collections","المجموعات","收藏","Koleksiyonlar","Sammlungen");
+R("Brand inspiration","إلهام الهوية","品牌灵感","Marka ilhamı","Marken-Inspiration");
+R("UI patterns","أنماط الواجهات","界面模式","Arayüz kalıpları","UI-Muster");
+R("Dev tools","أدوات المطورين","开发工具","Geliştirici araçları","Dev-Tools");
+R("Opening {c}.","جارٍ فتح {c}","正在打开“{c}”。","{c} açılıyor.","{c} wird geöffnet.");
+R("Your saved projects","مشاريعك المحفوظة","你收藏的项目","Kaydettiğin projeler","Deine gespeicherten Projekte");
+R("Nothing here yet","لا يوجد شيء هنا بعد","这里还没有内容","Burada henüz bir şey yok","Hier ist noch nichts");
+R("Tap the bookmark on any project to keep it here.","اضغط على علامة الحفظ في أي مشروع ليظهر هنا","点击任意项目上的书签，即可保存到这里。","Herhangi bir projedeki yer imine dokun, burada saklansın.","Tippe bei einem Projekt auf das Lesezeichen, um es hier zu speichern.");
+R("Saved to your collection","تم الحفظ في مجموعتك","已保存到你的收藏","Koleksiyonuna kaydedildi","In deiner Sammlung gespeichert");
+R("Removed from your collection","تمت الإزالة من مجموعتك","已从你的收藏移除","Koleksiyonundan kaldırıldı","Aus deiner Sammlung entfernt");
+R("Share profile","مشاركة الملف","分享主页","Profili paylaş","Profil teilen");
+R("Edit profile","تعديل الملف","编辑资料","Profili düzenle","Profil bearbeiten");
+R("Projects","المشاريع","项目","Projeler","Projekte");
+R("Followers","المتابعون","粉丝","Takipçiler","Follower");
+R("Appreciations","الإعجابات","获赞","Beğeniler","Wertschätzungen");
+R("Appreciated","أعجبتني","点赞过的","Beğenilenler","Gemocht");
+R("Skills","المهارات","技能","Beceriler","Skills");
+R("Availability","التوفر","可用状态","Müsaitlik","Verfügbarkeit");
+R("Links","الروابط","链接","Bağlantılar","Links");
+R("Open to work","متاح للعمل","开放工作机会","İş arıyor","Offen für Aufträge");
+R("Freelance and full-time, remote friendly.","عمل حر ودوام كامل، ومرحّب بالعمل عن بُعد","接受自由职业和全职，支持远程。","Serbest ve tam zamanlı, uzaktan çalışmaya açık.","Freelance und Vollzeit, Remote willkommen.");
+R("Prototyping","النماذج التفاعلية","原型设计","Prototipleme","Prototyping");
+R("Figma","Figma","Figma","Figma","Figma");
+R("Portfolio website","موقع الأعمال","作品集网站","Portfolyo sitesi","Portfolio-Website");
+R("Discord server","سيرفر ديسكورد","Discord 服务器","Discord sunucusu","Discord-Server");
+R("LinkedIn","LinkedIn","LinkedIn","LinkedIn","LinkedIn");
+R("{x} opens here.","يفتح {x} هنا","这里将打开 {x}。","{x} burada açılır.","Hier öffnet sich {x}.");
+R("Projects you appreciate show up here.","تظهر هنا المشاريع التي تعجبك","你点赞的项目会显示在这里。","Beğendiğin projeler burada görünür.","Projekte, die dir gefallen, erscheinen hier.");
+R("Link copied","تم نسخ الرابط","链接已复制","Bağlantı kopyalandı","Link kopiert");
+R("Copy the address bar to share","انسخ عنوان الصفحة للمشاركة","请复制地址栏中的链接来分享","Paylaşmak için adres çubuğunu kopyala","Kopiere zum Teilen die Adresse aus der Adressleiste.");
+R("UI/UX designer","مصمم واجهات وتجربة مستخدم","UI/UX 设计师","UI/UX tasarımcısı","UI/UX-Designer");
+R("I design clear, calm interfaces for Arabic-first products.","أصمم واجهات واضحة وهادئة لمنتجات تضع العربية أولًا","我为以阿拉伯语为先的产品设计清晰、平静的界面。","Arapçayı öne çıkaran ürünler için net ve sakin arayüzler tasarlıyorum.","Ich gestalte klare, ruhige Oberflächen für Produkte mit Arabisch im Mittelpunkt.");
+R("Account settings","إعدادات الحساب","账号设置","Hesap ayarları","Kontoeinstellungen");
+R("Manage how you appear and what you hear about.","تحكم في ظهورك وفي ما يصلك من إشعارات","管理你的公开形象和接收的通知。","Nasıl göründüğünü ve neler hakkında haber alacağını yönet.","Verwalte, wie du erscheinst und worüber du informiert wirst.");
+R("Account","الحساب","账号","Hesap","Konto");
+R("Notifications","الإشعارات","通知","Bildirimler","Benachrichtigungen");
+R("Privacy","الخصوصية","隐私","Gizlilik","Datenschutz");
+R("Appearance","المظهر","外观","Görünüm","Darstellung");
+R("Language","اللغة","语言","Dil","Sprache");
+R("Profile details","بيانات الملف","资料详情","Profil bilgileri","Profildetails");
+R("Display name","الاسم الظاهر","显示名称","Görünen ad","Anzeigename");
+R("Username","اسم المستخدم","用户名","Kullanıcı adı","Benutzername");
+R("Email","البريد الإلكتروني","邮箱","E-posta","E-Mail");
+R("Bio","نبذة","个人简介","Biyografi","Bio");
+R("optional","اختياري","选填","isteğe bağlı","optional");
+R("Headline","المسمى الوظيفي","职位头衔","Unvan","Titel");
+R("Location","الموقع","所在地","Konum","Standort");
+R("Saved {time}","تم الحفظ {time}","已保存 {time}","Kaydedildi {time}","Gespeichert {time}");
+R("Save changes","حفظ التغييرات","保存更改","Değişiklikleri kaydet","Änderungen speichern");
+R("Discard changes","تجاهل التغييرات","放弃更改","Değişiklikleri at","Änderungen verwerfen");
+R("Account removal","حذف الحساب","账号注销","Hesabı kaldırma","Konto entfernen");
+R("Delete account","حذف الحساب","删除账号","Hesabı sil","Konto löschen");
+R("This removes your 24 projects and your followers. You can’t undo it.","سيؤدي هذا إلى حذف مشاريعك الـ24 ومتابعيك، ولا يمكن التراجع عنه","这将删除你的 24 个项目和所有粉丝，且无法撤销。","Bu işlem 24 projeni ve takipçilerini siler. Geri alınamaz.","Entfernt deine 24 Projekte und Follower endgültig.");
+R("Shows an availability badge on your profile.","يعرض شارة التوفر في ملفك","在你的主页显示可用状态标识。","Profilinde bir müsaitlik rozeti gösterir.","Zeigt ein Verfügbarkeits-Badge in deinem Profil.");
+R("New followers","متابعون جدد","新增粉丝","Yeni takipçiler","Neue Follower");
+R("Tell me when someone follows my profile.","أخبرني عندما يتابع أحد ملفي","有人关注我的主页时通知我。","Biri profilimi takip ettiğinde bana haber ver.","Benachrichtige mich, wenn mir jemand folgt.");
+R("Appreciations on my projects","الإعجابات بمشاريعي","我的项目获赞","Projelerime gelen beğeniler","Wertschätzungen für meine Projekte");
+R("Tell me when someone likes a project I published.","أخبرني عندما يُعجب أحد بمشروع نشرته","有人喜欢我发布的项目时通知我。","Biri yayınladığım bir projeyi beğendiğinde bana haber ver.","Benachrichtige mich, wenn jemandem ein von mir veröffentlichtes Projekt gefällt.");
+R("Comments","التعليقات","评论","Yorumlar","Kommentare");
+R("Tell me when someone comments on my work.","أخبرني عندما يعلّق أحد على عملي","有人评论我的作品时通知我。","Biri çalışmama yorum yaptığında bana haber ver.","Benachrichtige mich, wenn jemand meine Arbeit kommentiert.");
+R("Weekly digest by email","ملخص أسبوعي بالبريد","每周邮件摘要","E-postayla haftalık özet","Wöchentliche Zusammenfassung per E-Mail");
+R("Sent every Sunday to {email}.","يُرسل كل أحد إلى {email}","每周日发送至 {email}。","Her pazar {email} adresine gönderilir.","Wird jeden Sonntag an {email} gesendet.");
+R("Show my profile in search","إظهار ملفي في البحث","在搜索中显示我的主页","Profilimi aramada göster","Mein Profil in der Suche anzeigen");
+R("People can find you by name and skills.","يمكن للناس العثور عليك بالاسم والمهارات","别人可以通过姓名和技能找到你。","İnsanlar seni adınla ve becerilerinle bulabilir.","Andere finden dich über Name und Skills.");
+R("Show my email on my profile","إظهار بريدي في ملفي","在主页显示我的邮箱","E-postamı profilimde göster","Meine E-Mail im Profil anzeigen");
+R("Visitors can see your email address.","يمكن للزوار رؤية بريدك الإلكتروني","访客可以看到你的邮箱地址。","Ziyaretçiler e-posta adresini görebilir.","Besucher können deine E-Mail-Adresse sehen.");
+R("Allow messages from anyone","السماح بالرسائل من الجميع","允许任何人给我发消息","Herkesten mesaj almaya izin ver","Nachrichten von allen erlauben");
+R("Turn off to hear only from people you follow.","أوقفه لتصلك الرسائل ممّن تتابعهم فقط","关闭后，只接收你关注的人发来的消息。","Kapatırsan yalnızca takip ettiklerinden mesaj alırsın.","Ausschalten, um nur von Personen zu hören, denen du folgst.");
+R("Reduce motion","تقليل الحركة","减少动态效果","Hareketi azalt","Bewegung reduzieren");
+R("Stops the rotating shapes in the background.","يوقف الأشكال الدوّارة في الخلفية","停止背景中旋转的图形。","Arka plandaki dönen şekilleri durdurur.","Hält die rotierenden Formen im Hintergrund an.");
+R("Show likes and comments on cards","إظهار الإعجابات والتعليقات على البطاقات","在卡片上显示点赞和评论数","Kartlarda beğeni ve yorumları göster","Likes und Kommentare auf Karten anzeigen");
+R("Hide the counts for a calmer feed.","أخفِ الأعداد لخلاصة أهدأ","隐藏数字，让内容更清爽。","Daha sakin bir akış için sayıları gizle.","Zahlen ausblenden für einen ruhigeren Feed.");
+R("Enter your display name.","أدخل اسمك الظاهر","请输入显示名称。","Görünen adını gir.","Gib deinen Anzeigenamen ein.");
+R("Enter a valid email address, like name@example.com.","أدخل بريدًا إلكترونيًا صحيحًا مثل name@example.com","请输入有效的邮箱地址，例如 name@example.com。","name@example.com gibi geçerli bir e-posta adresi gir.","Gib eine gültige E-Mail-Adresse ein, z. B. name@example.com.");
+R("Use at least 3 letters, numbers or hyphens.","استخدم 3 أحرف أو أرقام أو شرطات على الأقل","请至少使用 3 个字母、数字或连字符。","En az 3 harf, rakam veya tire kullan.","Verwende mindestens 3 Buchstaben, Ziffern oder Bindestriche.");
+R("Changes saved","تم حفظ التغييرات","更改已保存","Değişiklikler kaydedildi","Änderungen gespeichert");
+R("Delete your account?","حذف حسابك؟","删除你的账号？","Hesabını silmek istiyor musun?","Dein Konto löschen?");
+R("This removes your 24 projects and your followers. You can’t undo it. This is a demo, so nothing is deleted.","سيؤدي هذا إلى حذف مشاريعك الـ24 ومتابعيك، ولا يمكن التراجع عنه. هذا عرض تجريبي، لذلك لن يُحذف أي شيء","这将删除你的 24 个项目和所有粉丝，且无法撤销。这只是演示，不会真的删除任何内容。","Bu işlem 24 projeni ve takipçilerini siler. Geri alınamaz. Bu bir demodur, hiçbir şey silinmez.","Dadurch werden deine 24 Projekte und deine Follower entfernt. Das lässt sich nicht rückgängig machen. Dies ist eine Demo, es wird nichts gelöscht.");
+R("Keep account","إبقاء الحساب","保留账号","Hesabı koru","Konto behalten");
+R("Demo only: your account is safe","عرض تجريبي فقط: حسابك بأمان","仅为演示：你的账号安全无恙","Yalnızca demo: hesabın güvende","Nur eine Demo: Dein Konto ist sicher");
+R("{n} started following you.","بدأ {n} بمتابعتك","{n} 开始关注你了。","{n} seni takip etmeye başladı.","{n} folgt dir jetzt.");
+R("{n} appreciated {p}.","أُعجب {n} بمشروع {p}","{n} 赞了 {p}。","{n}, {p} projesini beğendi.","{n} gefällt {p}.");
+R("{n} commented on {p}.","علّق {n} على {p}","{n} 评论了 {p}。","{n}, {p} projesine yorum yaptı.","{n} hat {p} kommentiert.");
+R("2 min ago","قبل دقيقتين","2 分钟前","2 dk önce","vor 2 Min.");
+R("1 hour ago","قبل ساعة","1 小时前","1 saat önce","vor 1 Std.");
+R("Yesterday","أمس","昨天","Dün","Gestern");
+R("The publishing flow opens here.","تفتح شاشة النشر هنا","这里将打开发布流程。","Yayınlama akışı burada açılır.","Hier öffnet sich der Veröffentlichungsablauf.");
+R("{c} community opens here.","يفتح مجتمع {c} هنا","这里将打开“{c}”社区。","{c} topluluğu burada açılır.","Hier öffnet sich die Community „{c}“.");
+R("Our story opens here.","تفتح قصتنا هنا","这里将打开我们的故事页。","Hikâyemiz burada açılır.","Hier öffnet sich unsere Geschichte.");
+R("You follow {n}","أنت تتابع {n}","你已关注 {n}","{n} kişisini takip ediyorsun","Du folgst {n}");
+R("Unfollowed {n}","ألغيت متابعة {n}","已取消关注 {n}","{n} takibi bırakıldı","Du folgst {n} nicht mehr");
+R("Menu","القائمة","菜单","Menü","Menü");
+R("My profile","ملفي الشخصي","我的主页","Profilim","Mein Profil");
+R("Main navigation","التنقل الرئيسي","主导航","Ana gezinme","Hauptnavigation");
+R("Sidebar","الشريط الجانبي","侧边栏","Kenar çubuğu","Seitenleiste");
+R("Collapse sidebar","طيّ الشريط الجانبي","收起侧边栏","Kenar çubuğunu daralt","Seitenleiste einklappen");
+R("Expand sidebar","توسيع الشريط الجانبي","展开侧边栏","Kenar çubuğunu genişlet","Seitenleiste ausklappen");
+R("Save {t}","احفظ {t}","收藏 {t}","{t} projesini kaydet","{t} speichern");
+R("Appreciate {t}","أعجبني {t}","赞 {t}","{t} projesini beğen","{t} wertschätzen");
+
+R("Platform","المنصة","平台","Platform","Plattform");
+R("Community","المجتمع","社区","Topluluk","Community");
+R("Legal","قانوني","法律信息","Yasal","Rechtliches");
+R("Community guidelines","إرشادات المجتمع","社区准则","Topluluk kuralları","Community-Richtlinien");
+R("Report content","الإبلاغ عن محتوى","举报内容","İçeriği bildir","Inhalt melden");
+R("Terms of service","شروط الخدمة","服务条款","Hizmet şartları","Nutzungsbedingungen");
+R("Privacy policy","سياسة الخصوصية","隐私政策","Gizlilik politikası","Datenschutzerklärung");
+R("Cookie policy","سياسة ملفات الارتباط","Cookie 政策","Çerez politikası","Cookie-Richtlinie");
+R("© 2026 Arab Designers. Creativity connects us.","© 2026 Arab Designers. الإبداع يجمعنا","© 2026 Arab Designers。创意，连接彼此。","© 2026 Arab Designers. Yaratıcılık bizi birleştirir.","© 2026 Arab Designers. Kreativität verbindet uns.");
+R("The reporting form opens here.","يفتح نموذج الإبلاغ هنا","这里将打开举报表单。","Bildirme formu burada açılır.","Hier öffnet sich das Meldeformular.");
+R("Page not found","الصفحة غير موجودة","页面不存在","Sayfa bulunamadı","Seite nicht gefunden");
+R("The page you are looking for doesn’t exist or has moved.","الصفحة التي تبحث عنها غير موجودة أو تم نقلها","你要找的页面不存在，或已被移动。","Aradığın sayfa mevcut değil ya da taşınmış.","Die gesuchte Seite existiert nicht oder wurde verschoben.");
+R("Back to home","العودة إلى الرئيسية","返回首页","Ana sayfaya dön","Zurück zur Startseite");
+R("Loading","جارٍ التحميل","加载中","Yükleniyor","Wird geladen");
+R("Last updated {date}","آخر تحديث: {date}","最后更新：{date}","Son güncelleme: {date}","Zuletzt aktualisiert: {date}");
+R("We use cookies to keep Arab Designers working and to understand how it is used.","نستخدم ملفات الارتباط لتشغيل Arab Designers وفهم طريقة استخدامه","我们使用 Cookie 来保证 Arab Designers 正常运行，并了解它的使用情况。","Arab Designers’ın çalışmasını sağlamak ve nasıl kullanıldığını anlamak için çerezler kullanıyoruz.","Wir verwenden Cookies, damit Arab Designers funktioniert und um zu verstehen, wie es genutzt wird.");
+R("Accept all","قبول الكل","全部接受","Tümünü kabul et","Alle akzeptieren");
+R("Essential only","الضرورية فقط","仅必要项","Yalnızca gerekli olanlar","Nur notwendige");
+R("Preferences saved","تم حفظ تفضيلاتك","偏好已保存","Tercihlerin kaydedildi","Einstellungen gespeichert");
+R("Cookies","ملفات الارتباط","Cookie","Çerezler","Cookies");
+R("Arab Designers is a place to share work and grow together. These rules keep it kind, fair and useful.","Arab Designers مكان لمشاركة الأعمال والنمو معًا. هذه القواعد تحافظ على مجتمع لطيف وعادل ومفيد","Arab Designers 是一个分享作品、共同成长的地方。这些规则让社区保持友善、公平且有价值。","Arab Designers, işleri paylaşıp birlikte büyüdüğümüz bir yer. Bu kurallar toplulukta nezaketi, adaleti ve faydayı korur.","Arab Designers ist ein Ort, um Arbeiten zu teilen und gemeinsam zu wachsen. Diese Regeln halten die Community freundlich, fair und nützlich.");
+R("Share your own work","شارك عملك أنت","分享你自己的作品","Kendi işini paylaş","Teile deine eigene Arbeit");
+R("Only publish projects you made or have permission to share.","انشر فقط المشاريع التي أنجزتها أو لديك إذن بمشاركتها","只发布你自己完成或已获授权分享的项目。","Yalnızca kendi yaptığın ya da paylaşma iznin olan projeleri yayınla.","Veröffentliche nur Projekte, die du selbst gemacht hast oder teilen darfst.");
+R("Credit others","اذكر أصحاب الفضل","注明他人贡献","Başkalarına kaynak göster","Nenne andere");
+R("Name collaborators and sources whenever you use their work.","اذكر المشاركين والمصادر كلما استخدمت أعمالهم","使用他人作品时，请注明合作者和来源。","Başkalarının işini kullandığında ortakları ve kaynakları belirt.","Nenne Mitwirkende und Quellen, wenn du ihre Arbeit verwendest.");
+R("Be respectful","كن محترمًا","保持尊重","Saygılı ol","Sei respektvoll");
+R("No harassment, hate speech or personal attacks.","لا للمضايقة ولا لخطاب الكراهية ولا للهجمات الشخصية","禁止骚扰、仇恨言论和人身攻击。","Tacize, nefret söylemine ve kişisel saldırılara yer yok.","Keine Belästigung, Hassrede oder persönlichen Angriffe.");
+R("Keep it safe","حافظ على الأمان","维护安全","Güvenliği koru","Sorge für Sicherheit");
+R("No spam, scams, malware or adult content.","لا للرسائل المزعجة ولا للاحتيال ولا للبرمجيات الخبيثة ولا للمحتوى الإباحي","禁止垃圾信息、诈骗、恶意软件和成人内容。","Spam, dolandırıcılık, zararlı yazılım ve yetişkin içeriğe izin verilmez.","Kein Spam, keine Betrugsversuche, keine Schadsoftware und keine Inhalte für Erwachsene.");
+R("By using Arab Designers you agree to these terms. Please read them carefully.","باستخدامك Arab Designers فإنك توافق على هذه الشروط. يرجى قراءتها بعناية","使用 Arab Designers 即表示你同意这些条款，请仔细阅读。","Arab Designers’ı kullanarak bu şartları kabul etmiş olursun. Lütfen dikkatle oku.","Mit der Nutzung von Arab Designers stimmst du diesen Bedingungen zu. Bitte lies sie sorgfältig.");
+R("Your account","حسابك","你的账号","Hesabın","Dein Konto");
+R("You are responsible for your account and for keeping your password safe.","أنت مسؤول عن حسابك وعن الحفاظ على كلمة مرورك","你需要对自己的账号负责，并妥善保管密码。","Hesabından ve şifreni güvende tutmaktan sen sorumlusun.","Du bist für dein Konto und den Schutz deines Passworts verantwortlich.");
+R("Your work","عملك","你的作品","Çalışmaların","Deine Arbeiten");
+R("You keep ownership of what you publish and give us permission to display it on the platform.","تحتفظ بملكية ما تنشره وتمنحنا إذن عرضه على المنصة","你保留所发布内容的所有权，并授权我们在平台上展示。","Yayınladıklarının sahibi sen kalırsın ve bunları platformda göstermemize izin verirsin.","Du behältst die Rechte an deinen Inhalten und erlaubst uns, sie auf der Plattform anzuzeigen.");
+R("Acceptable use","الاستخدام المقبول","合理使用","Kabul edilebilir kullanım","Zulässige Nutzung");
+R("You agree to follow our community guidelines and applicable laws.","توافق على الالتزام بإرشادات المجتمع والقوانين المعمول بها","你同意遵守我们的社区准则和适用法律。","Topluluk kurallarımıza ve yürürlükteki yasalara uymayı kabul edersin.","Du verpflichtest dich, unsere Community-Richtlinien und geltendes Recht einzuhalten.");
+R("Changes","التغييرات","条款变更","Değişiklikler","Änderungen");
+R("We may update these terms and will tell you about important changes.","قد نحدّث هذه الشروط وسنخبرك بالتغييرات المهمة","我们可能会更新这些条款，并会就重要变更通知你。","Bu şartları güncelleyebiliriz; önemli değişiklikleri sana bildiririz.","Wir können diese Bedingungen aktualisieren und informieren dich über wichtige Änderungen.");
+R("We collect only what we need to run Arab Designers, and we never sell your personal data.","نجمع فقط ما نحتاجه لتشغيل Arab Designers، ولا نبيع بياناتك الشخصية أبدًا","我们只收集运营 Arab Designers 所必需的信息，绝不出售你的个人数据。","Arab Designers’ı işletmek için yalnızca gerekli olanı topluyoruz ve kişisel verilerini asla satmıyoruz.","Wir erheben nur, was wir für den Betrieb von Arab Designers brauchen, und verkaufen deine persönlichen Daten nie.");
+R("What we collect","ما نجمعه","我们收集什么","Neleri topluyoruz","Was wir erheben");
+R("Your profile details, the work you publish and basic usage information.","بيانات ملفك الشخصي والأعمال التي تنشرها ومعلومات الاستخدام الأساسية","你的资料信息、你发布的作品以及基本使用信息。","Profil bilgilerin, yayınladığın işler ve temel kullanım bilgileri.","Deine Profilangaben, die von dir veröffentlichten Arbeiten und grundlegende Nutzungsdaten.");
+R("How we use it","كيف نستخدمها","我们如何使用","Nasıl kullanıyoruz","Wie wir sie nutzen");
+R("To show your work, personalize your feed and keep the platform secure.","لعرض أعمالك وتخصيص خلاصتك وحماية المنصة","用于展示你的作品、个性化你的推荐并保障平台安全。","İşlerini göstermek, akışını kişiselleştirmek ve platformu güvende tutmak için.","Um deine Arbeiten anzuzeigen, deinen Feed anzupassen und die Plattform sicher zu halten.");
+R("Your choices","خياراتك","你的选择","Tercihlerin","Deine Optionen");
+R("You can edit or delete your data, and control who sees your profile, in Settings.","يمكنك تعديل بياناتك أو حذفها والتحكم في من يرى ملفك من الإعدادات","你可以在设置中编辑或删除数据，并控制谁能看到你的主页。","Verilerini düzenleyebilir veya silebilir, profilini kimin görebileceğini Ayarlar’dan belirleyebilirsin.","In den Einstellungen kannst du deine Daten bearbeiten oder löschen und festlegen, wer dein Profil sieht.");
+R("Contact","تواصل معنا","联系我们","İletişim","Kontakt");
+R("Write to privacy@example.com with any question.","راسلنا على privacy@example.com لأي استفسار","如有任何问题，请发邮件至 privacy@example.com。","Her türlü soru için privacy@example.com adresine yaz.","Bei Fragen schreib an privacy@example.com.");
+R("We use a few cookies and local storage to remember your preferences.","نستخدم عددًا قليلًا من ملفات الارتباط والتخزين المحلي لتذكّر تفضيلاتك","我们使用少量 Cookie 和本地存储来记住你的偏好。","Tercihlerini hatırlamak için birkaç çerez ve yerel depolama kullanıyoruz.","Wir verwenden einige Cookies und lokalen Speicher, um deine Einstellungen zu speichern.");
+R("Essential","الضرورية","必要项","Gerekli olanlar","Notwendig");
+R("Keep you signed in and remember your language and sidebar choices.","تُبقيك مسجّلًا للدخول وتتذكّر لغتك واختيارات الشريط الجانبي","保持你的登录状态，并记住你的语言和侧边栏选择。","Oturumunu açık tutar; dil ve kenar çubuğu tercihlerini hatırlar.","Halten dich angemeldet und merken sich Sprache und Seitenleisten-Einstellungen.");
+R("Analytics","التحليلات","分析","Analitik","Analyse");
+R("Help us understand which pages are useful. You can switch this off at any time.","تساعدنا على معرفة الصفحات المفيدة. يمكنك إيقافها في أي وقت","帮助我们了解哪些页面有用。你可以随时关闭。","Hangi sayfaların işe yaradığını anlamamıza yardım eder. İstediğin zaman kapatabilirsin.","Helfen uns zu verstehen, welche Seiten nützlich sind. Du kannst das jederzeit ausschalten.");
+R("Switch to dark mode","التبديل إلى الوضع الداكن","切换到深色模式","Koyu moda geç","Zum dunklen Modus wechseln");
+R("Switch to light mode","التبديل إلى الوضع الفاتح","切换到浅色模式","Açık moda geç","Zum hellen Modus wechseln");
+const MISS=new Set();
+const t=k=>{const v=(TR[S.lang]||{})[k];if(v!==undefined)return v;if(S.lang!=="en")MISS.add(k);return k};
+const tf=(k,o)=>t(k).replace(/\{(\w+)\}/g,(m,n)=>o[n]!==undefined?o[n]:m);
+const S={lang:"en",sb:"expanded",liked:new Set(),saved:new Set(["najma"]),follow:new Set(["Rana Ibrahim"]),seats:new Set(),jobs:new Set(),q:"",chip:{},tab:{},limit:{},sort:"Most appreciated",flt:{liked:false,saved:false,open:false},pt:"Projects",sp:"Account",rm:false,stat:true,err:null,tg:{nf:true,ap:true,cm:true,wd:false,wd2:false,ps:true,pe:false,pm:true,rm:false,stat:true},form:{name:"Ahmed Mansour",user:"ahmed-mansour",email:"ahmed@example.com",bio:"",head:"",loc:""},saveAt:"10:42",cookie:null,loading:false};
+const DEF=l=>({bio:TR[l]["I design clear, calm interfaces for Arabic-first products."],head:TR[l]["UI/UX designer"],loc:TR[l]["Cairo, Egypt"]});
+const LS={get(k){try{return JSON.parse(localStorage.getItem("ad_"+k))}catch(e){return null}},set(k,v){try{localStorage.setItem("ad_"+k,JSON.stringify(v))}catch(e){}}};
+function persist(){LS.set("st",{lang:S.lang,sb:S.sb,liked:[...S.liked],saved:[...S.saved],follow:[...S.follow],seats:[...S.seats],jobs:[...S.jobs],rm:S.rm,stat:S.stat,tg:S.tg})}
+S.cookie=LS.get("ck");
+(function(){const o=LS.get("st");if(o){if(LANGS.includes(o.lang))S.lang=o.lang;if(["expanded","collapsed","hidden"].includes(o.sb))S.sb=o.sb;S.liked=new Set(o.liked||[]);S.saved=new Set(o.saved||["najma"]);S.follow=new Set(o.follow||[]);S.seats=new Set(o.seats||[]);S.jobs=new Set(o.jobs||[]);S.rm=!!o.rm;S.stat=o.stat!==false;S.tg={...S.tg,...(o.tg||{})};S.tg.rm=S.rm;S.tg.stat=S.stat}Object.assign(S.form,DEF(S.lang))})();
+let SAVED_FORM={...S.form};
+S.theme=document.documentElement.getAttribute("data-theme")||"light";
+function setTheme(v){S.theme=v;document.documentElement.setAttribute("data-theme",v);LS.set("theme",v);const m=document.querySelector('meta[name=theme-color]');if(m)m.setAttribute("content",v==="dark"?"#0A1A52":"#1752D2");render(true)}
+
+function setLang(l){const o=DEF(S.lang),n=DEF(l);["bio","head","loc"].forEach(k=>{if(S.form[k]===o[k])S.form[k]=n[k];if(SAVED_FORM[k]===o[k])SAVED_FORM[k]=n[k]});S.lang=l;persist();render(true)}
+const P=(id,cat,title,au,ini,likes,cm,tags,art,g,k)=>({id,cat,title,au,ini,likes,cm,tags,art,g,k});
+const PR=[
+P("daylo","UI/UX design","Daylo, a money app for everyday spending","Nour Hassan","NH",2400,86,["Figma","Fintech"],"daylo",["UI/UX","Mobile apps"],"d"),
+P("nuqta","Branding","Nuqta, a new point of view","Lina Haddad","LH",3100,112,["Identity","Arabic type"],"nuqta",["Branding","Typography"],"d"),
+P("huroof","Typography","Letters from our streets","Omar Al Masri","OM",1900,74,["Lettering","Arabic type"],"huroof",["Typography"],"d"),
+P("najma","Branding","Najma Coffee, visual identity and packaging","Rana Ibrahim","RI",3200,120,["Identity","Packaging"],"najma",["Branding"],"d"),
+P("lines","Poster design","Between the lines, a typographic study","Youssef Amr","YA",1400,58,["Poster","Print"],"lines",["Poster design","Typography"],"d"),
+P("nile","Illustration","Nile Stories, an illustration series","Laila Mansour","LM",2700,93,["Procreate","Series"],"nile",["Illustration"],"d"),
+P("souq","UI/UX design","Souq Admin, an analytics dashboard","Hana Fouad","HF",1500,48,["Dashboard","Figma"],"souq",["UI/UX","Web","Web development"],"dv"),
+P("ritual","Art direction","Everyday rituals, objects of daily life","Salma Adel","SA",1200,39,["Art direction","Photo"],"ritual",["Illustration"],"d"),
+P("tides","Motion","Tides, a looping motion pack","Mariam Fathy","MF",1300,44,["After Effects","Loop"],"motion",["Motion"],"d"),
+P("kit","Open source","Arabic Fonts Kit, a font loader for the web","Omar Hady","OH",2000,64,["TypeScript","npm"],"kit",["Open source","Web","Web development"],"v"),
+P("task","Development","Taskflow, a project board for small teams","Sara Adel","SA",1100,42,["React","Node.js"],"task",["Web","Web development","Backend"],"v"),
+P("safar","Mobile app","Safar, a trip planner built with Flutter","Mostafa Salem","MS",1800,57,["Flutter","Firebase"],"safar",["Mobile apps"],"v"),
+P("api","Backend","Souq API, a REST service for stores","Karim Nabil","KN",1300,36,["Node.js","PostgreSQL"],"api",["Backend"],"v"),
+P("comps","Design systems","Naqsh UI, an RTL-first component library","Dina Samir","DS",2200,81,["React","Storybook"],"comps",["Design systems","Web","UI/UX"],"v"),
+P("chat","AI","Raqeeb, a support chat assistant","Tarek Wael","TW",980,27,["Python","LLM"],"chat",["AI"],"v"),
+P("rtl","Open source","Mirror, RTL helpers for CSS","Yara Emad","YE",1600,52,["CSS","npm"],"rtl",["Open source","Web"],"v"),
+P("bayt","Web design","Bayt, a real estate landing page","Youssef Karim","YK",940,31,["Webflow","Landing"],"bayt",["Web","Web development","UI/UX"],"hv")
+];
+const byId=Object.fromEntries(PR.map(p=>[p.id,p]));
+const HOME=["daylo","najma","safar","kit","task","souq","nile","tides"].map(i=>byId[i]);
+const PEOPLE=[["Rana Ibrahim","RI","Brand designer","Visual identity","Design"],["Mostafa Salem","MS","Mobile developer","Flutter apps","Dev"],["Sara Adel","SA","Frontend developer","React, design systems","Dev"],["Lina Haddad","LH","Brand designer","Arabic type","Design"],["Omar Al Masri","OM","Typographer","Lettering","Design"],["Nour Hassan","NH","Product designer","Fintech","Design"],["Laila Mansour","LM","Illustrator","Editorial","Design"],["Karim Nabil","KN","Backend developer","APIs","Dev"],["Dina Samir","DS","Design engineer","Design systems","Dev"]];
+const JOBS=[["Senior product designer","Fawry","Cairo, Egypt","Full-time","Design"],["Brand designer","Careem","Dubai, UAE","Full-time","Design"],["Frontend developer","Vezeeta","Remote","Full-time","Development"],["Arabic type designer","Typotheque","Remote","Freelance","Design"],["Flutter developer","Swvl","Cairo, Egypt","Full-time","Development"],["Motion designer","Anghami","Beirut, Lebanon","Freelance","Design"],["UX researcher","Noon","Riyadh, KSA","Full-time","Design"],["Backend engineer","Tabby","Remote","Full-time","Development"],["Illustrator","Kitab Sawti","Remote","Freelance","Design"],["Design systems engineer","Talabat","Dubai, UAE","Full-time","Development"],["Art director","Vodafone Egypt","Cairo, Egypt","Full-time","Design"],["Mobile UI designer","Instabug","Remote","Full-time","Design"]];
+const EVENTS=[["DEC","05","Live talk","Arabic type, new possibilities","A conversation on culture, craft, and the next wave.","Online · 7:00 PM GST · Free to join"],["DEC","12","Workshop","Portfolio reviews with senior designers","Bring your case study and leave with a clear plan.","Online · 6:00 PM GST · 40 seats"],["DEC","19","Meetup","Design systems in Arabic","RTL, typography and tokens from teams that ship.","Cairo · 6:30 PM EET · Free to join"],["DEC","22","Live talk","From idea to launch","Three founders share how they shipped their first product.","Online · 8:00 PM GST · Free to join"],["JAN","09","Meetup","Cairo creative breakfast","Coffee, sketchbooks and good company.","Cairo · 10:00 AM EET · 30 seats"]];
+const COLLS=[["Brand inspiration",12,["najma","nuqta","huroof"]],["Arabic type",8,["huroof","lines","nuqta"]],["UI patterns",21,["daylo","souq","comps"]],["Dev tools",6,["kit","task","api"]]];
+const cov=a=>`<svg viewBox="0 0 300 200" preserveAspectRatio="xMidYMid slice" aria-hidden="true">${COV[a]}</svg>`;
+const sbItems=[["home","home","Home"],["explore","grid","Explore work"],["people","users","Designers"],["opportunities","brief","Opportunities"],["events","cal","Events"],["saved","bm","Saved collections"]];
+const navItems=[["home","Home"],["designers","Designers works"],["developers","Developers works"],["profile","Profile"],["account","Settings"]];
+const COMM=["Brand & identity","Arabic typography","Product design"];
+const LEGAL={guidelines:["Community guidelines","Arab Designers is a place to share work and grow together. These rules keep it kind, fair and useful.",[["Share your own work","Only publish projects you made or have permission to share."],["Credit others","Name collaborators and sources whenever you use their work."],["Be respectful","No harassment, hate speech or personal attacks."],["Keep it safe","No spam, scams, malware or adult content."]]],terms:["Terms of service","By using Arab Designers you agree to these terms. Please read them carefully.",[["Your account","You are responsible for your account and for keeping your password safe."],["Your work","You keep ownership of what you publish and give us permission to display it on the platform."],["Acceptable use","You agree to follow our community guidelines and applicable laws."],["Changes","We may update these terms and will tell you about important changes."]]],privacy:["Privacy policy","We collect only what we need to run Arab Designers, and we never sell your personal data.",[["What we collect","Your profile details, the work you publish and basic usage information."],["How we use it","To show your work, personalize your feed and keep the platform secure."],["Your choices","You can edit or delete your data, and control who sees your profile, in Settings."],["Contact","Write to privacy@example.com with any question."]]],cookies:["Cookie policy","We use a few cookies and local storage to remember your preferences.",[["Essential","Keep you signed in and remember your language and sidebar choices."],["Analytics","Help us understand which pages are useful. You can switch this off at any time."]]]};
+const KNOWN=["home","designers","developers","explore","people","opportunities","events","saved","profile","account","terms","privacy","guidelines","cookies"];
+const SKV=["home","designers","developers","explore","people","opportunities","events"];
+const STAR='M16.0,0.0 L16.0,0.4 L15.9,0.8 L15.8,1.2 L15.6,1.6 L15.4,2.0 L15.2,2.4 L14.9,2.8 L14.6,3.1 L14.2,3.4 L13.9,3.7 L14.0,4.2 L14.2,4.6 L14.3,5.0 L14.3,5.5 L14.3,5.9 L14.3,6.4 L14.3,6.8 L14.2,7.2 L14.0,7.6 L13.9,8.0 L13.6,8.3 L13.4,8.7 L13.0,9.0 L12.7,9.2 L12.3,9.5 L11.9,9.7 L11.5,9.8 L11.1,10.0 L10.6,10.1 L10.2,10.2 L10.1,10.6 L10.0,11.1 L9.8,11.5 L9.7,11.9 L9.5,12.3 L9.2,12.7 L9.0,13.0 L8.7,13.4 L8.3,13.6 L8.0,13.9 L7.6,14.0 L7.2,14.2 L6.8,14.3 L6.4,14.3 L5.9,14.3 L5.5,14.3 L5.0,14.3 L4.6,14.2 L4.2,14.0 L3.7,13.9 L3.4,14.2 L3.1,14.6 L2.8,14.9 L2.4,15.2 L2.0,15.4 L1.6,15.6 L1.2,15.8 L0.8,15.9 L0.4,16.0 L0.0,16.0 L-0.4,16.0 L-0.8,15.9 L-1.2,15.8 L-1.6,15.6 L-2.0,15.4 L-2.4,15.2 L-2.8,14.9 L-3.1,14.6 L-3.4,14.2 L-3.7,13.9 L-4.2,14.0 L-4.6,14.2 L-5.0,14.3 L-5.5,14.3 L-5.9,14.3 L-6.4,14.3 L-6.8,14.3 L-7.2,14.2 L-7.6,14.0 L-8.0,13.9 L-8.3,13.6 L-8.7,13.4 L-9.0,13.0 L-9.2,12.7 L-9.5,12.3 L-9.7,11.9 L-9.8,11.5 L-10.0,11.1 L-10.1,10.6 L-10.2,10.2 L-10.6,10.1 L-11.1,10.0 L-11.5,9.8 L-11.9,9.7 L-12.3,9.5 L-12.7,9.2 L-13.0,9.0 L-13.4,8.7 L-13.6,8.3 L-13.9,8.0 L-14.0,7.6 L-14.2,7.2 L-14.3,6.8 L-14.3,6.4 L-14.3,5.9 L-14.3,5.5 L-14.3,5.0 L-14.2,4.6 L-14.0,4.2 L-13.9,3.7 L-14.2,3.4 L-14.6,3.1 L-14.9,2.8 L-15.2,2.4 L-15.4,2.0 L-15.6,1.6 L-15.8,1.2 L-15.9,0.8 L-16.0,0.4 L-16.0,0.0 L-16.0,-0.4 L-15.9,-0.8 L-15.8,-1.2 L-15.6,-1.6 L-15.4,-2.0 L-15.2,-2.4 L-14.9,-2.8 L-14.6,-3.1 L-14.2,-3.4 L-13.9,-3.7 L-14.0,-4.2 L-14.2,-4.6 L-14.3,-5.0 L-14.3,-5.5 L-14.3,-5.9 L-14.3,-6.4 L-14.3,-6.8 L-14.2,-7.2 L-14.0,-7.6 L-13.9,-8.0 L-13.6,-8.3 L-13.4,-8.7 L-13.0,-9.0 L-12.7,-9.2 L-12.3,-9.5 L-11.9,-9.7 L-11.5,-9.8 L-11.1,-10.0 L-10.6,-10.1 L-10.2,-10.2 L-10.1,-10.6 L-10.0,-11.1 L-9.8,-11.5 L-9.7,-11.9 L-9.5,-12.3 L-9.2,-12.7 L-9.0,-13.0 L-8.7,-13.4 L-8.3,-13.6 L-8.0,-13.9 L-7.6,-14.0 L-7.2,-14.2 L-6.8,-14.3 L-6.4,-14.3 L-5.9,-14.3 L-5.5,-14.3 L-5.0,-14.3 L-4.6,-14.2 L-4.2,-14.0 L-3.7,-13.9 L-3.4,-14.2 L-3.1,-14.6 L-2.8,-14.9 L-2.4,-15.2 L-2.0,-15.4 L-1.6,-15.6 L-1.2,-15.8 L-0.8,-15.9 L-0.4,-16.0 L-0.0,-16.0 L0.4,-16.0 L0.8,-15.9 L1.2,-15.8 L1.6,-15.6 L2.0,-15.4 L2.4,-15.2 L2.8,-14.9 L3.1,-14.6 L3.4,-14.2 L3.7,-13.9 L4.2,-14.0 L4.6,-14.2 L5.0,-14.3 L5.5,-14.3 L5.9,-14.3 L6.4,-14.3 L6.8,-14.3 L7.2,-14.2 L7.6,-14.0 L8.0,-13.9 L8.3,-13.6 L8.7,-13.4 L9.0,-13.0 L9.2,-12.7 L9.5,-12.3 L9.7,-11.9 L9.8,-11.5 L10.0,-11.1 L10.1,-10.6 L10.2,-10.2 L10.6,-10.1 L11.1,-10.0 L11.5,-9.8 L11.9,-9.7 L12.3,-9.5 L12.7,-9.2 L13.0,-9.0 L13.4,-8.7 L13.6,-8.3 L13.9,-8.0 L14.0,-7.6 L14.2,-7.2 L14.3,-6.8 L14.3,-6.4 L14.3,-5.9 L14.3,-5.5 L14.3,-5.0 L14.2,-4.6 L14.0,-4.2 L13.9,-3.7 L14.2,-3.4 L14.6,-3.1 L14.9,-2.8 L15.2,-2.4 L15.4,-2.0 L15.6,-1.6 L15.8,-1.2 L15.9,-0.8 L16.0,-0.4Z';
+let V="home";
+const TOPIC={nf:"Page not found",terms:"Terms of service",privacy:"Privacy policy",guidelines:"Community guidelines",cookies:"Cookie policy",home:"Home",designers:"Designers works",developers:"Developers works",profile:"Profile",account:"Settings",explore:"Explore work",people:"Designers",opportunities:"Opportunities",events:"Events",saved:"Saved collections"};
+function card(p){const lk=S.liked.has(p.id),sv=S.saved.has(p.id);return `<article class="card"><div class="cover">${cov(p.art)}<span class="pill cat">${esc(t(p.cat))}</span><div class="acts"><button class="gb ${sv?"on":""}" data-act="save" data-id="${p.id}" aria-pressed="${sv}" aria-label="${esc(tf("Save {t}",{t:p.title}))}">${ic("bm",18,2)}</button><button class="gb ${lk?"on":""}" data-act="like" data-id="${p.id}" aria-pressed="${lk}" aria-label="${esc(tf("Appreciate {t}",{t:p.title}))}">${ic("heart",18,2)}</button></div></div><h3 class="ttl">${esc(p.title)}</h3><div class="meta"><span class="avt">${p.ini}</span><span class="au">${esc(p.au)}</span><span class="cnt"><span class="lk ${lk?"on":""}">${ic("heart",17,1.8)}${fmt(p.likes+(lk?1:0))}</span><span>${ic("chat",17,1.8)}${p.cm}</span></span></div><div class="tags">${p.tags.map(x=>`<span class="pill">${esc(t(x))}</span>`).join("")}</div></article>`}
+const skCard=()=>`<article class="card sk" aria-hidden="true"><div class="cover shim"></div><div class="ttl"><span class="bar shim" style="width:92%"></span><span class="bar shim" style="width:58%"></span></div><div class="meta"><span class="avt shim"></span><span class="bar shim" style="width:40%;margin:0"></span></div><div class="tags"><span class="pill shim" style="width:64px"></span><span class="pill shim" style="width:78px"></span></div></article>`;
+const skGrid=n=>`<div class="grid" role="status" aria-label="${esc(t("Loading"))}">${Array.from({length:n},skCard).join("")}</div>`;
+const skRows=(n,c)=>`<div class="list" role="status" aria-label="${esc(t("Loading"))}">${Array.from({length:n},()=>`<div class="${c} shim" aria-hidden="true"></div>`).join("")}</div>`;
+function empty(i,h,p,b){return `<div class="empty"><div class="ei">${ic(i,28)}</div><h3>${esc(t(h))}</h3><p>${esc(t(p))}</p>${b||""}</div>`}
+function chips(key,items){const cur=S.chip[key]||"All";return `<div class="chips" role="group">${items.map(c=>`<button class="chip" data-act="chip" data-k="${key}" data-v="${c}" aria-pressed="${c===cur}">${esc(t(c))}</button>`).join("")}</div>`}
+function sorter(){return `<label class="sel"><span class="sr">${esc(t("Sort"))}</span><select id="sort">${["Most appreciated","Newest","Most discussed"].map(o=>`<option value="${o}" ${S.sort===o?"selected":""}>${esc(t("Sort"))}: ${esc(t(o))}</option>`).join("")}</select>${ic("chd",18)}</label>`}
+function fbtn(){return `<button class="btn sec" data-act="flt" aria-expanded="${S.flt.open}" style="padding:0 20px">${esc(t("Filters"))} ${ic("slider",18)}</button>`}
+function frow(){return S.flt.open?`<div class="chips" style="margin:0 0 18px"><button class="chip" data-act="fl" data-v="liked" aria-pressed="${S.flt.liked}">${esc(t("Liked by me"))}</button><button class="chip" data-act="fl" data-v="saved" aria-pressed="${S.flt.saved}">${esc(t("Saved by me"))}</button></div>`:""}
+function list(key,base){let L=base.slice();const c=S.chip[key]||"All";if(c!=="All")L=L.filter(p=>p.g.includes(c));const q=S.q.trim().toLowerCase();if(q&&(key==="home"||key==="explore"))L=L.filter(p=>(p.title+" "+p.au+" "+p.tags.join(" ")+" "+p.cat+" "+t(p.cat)+" "+p.tags.map(t).join(" ")).toLowerCase().includes(q));if(S.flt.liked)L=L.filter(p=>S.liked.has(p.id));if(S.flt.saved)L=L.filter(p=>S.saved.has(p.id));const tab=S.tab[key];if(tab==="Following")L=L.filter(p=>S.follow.has(p.au));if(S.sort==="Most appreciated"||tab==="Recommended")L.sort((a,b)=>b.likes-a.likes);else if(S.sort==="Most discussed")L.sort((a,b)=>b.cm-a.cm);else L.sort((a,b)=>PR.indexOf(b)-PR.indexOf(a));return L}
+function gridHTML(key,base,page){if(S.loading)return skGrid(page);const L=list(key,base);const lim=S.limit[key]||page;if(!L.length)return empty("search","No projects match","Try another filter or clear your search.",`<button class="btn sec" data-act="clear" data-k="${key}">${esc(t("Clear filters"))}</button>`);const sh=L.slice(0,lim);return `<div class="grid">${sh.map(card).join("")}</div>${L.length>lim?`<div class="more"><button class="btn dark" data-act="more" data-k="${key}" data-n="${page}" style="height:48px;padding:0 32px">${esc(t("Show more projects"))}</button></div>`:""}`}
+function personCard(p){const f=S.follow.has(p[0]);return `<div class="pc"><div class="slot"><span class="avt">${p[1]}</span>${ic("img",24,1.6)}<span>${esc(t("Cover image"))}</span></div><div><b>${p[0]}</b><span class="r">${esc(t(p[2]))}</span><span class="r">${esc(t(p[3]))}</span><button class="btn ${f?"pri":"out"} sm" data-act="follow" data-n="${esc(p[0])}" aria-pressed="${f}">${f?ic("check",18,2.4)+esc(t("FollowingBtn")):esc(t("Follow"))}</button></div></div>`}
+function head(h,s){return `<div class="panel glass"><div class="ph"><div><h1>${esc(t(h))}</h1><p class="sub">${esc(t(s))}</p></div><div class="tools">${sorter()}${fbtn()}</div></div><div style="margin-top:28px">${frow()}</div>`}
+const collHTML=()=>`<div class="coll">${COLLS.map(c=>`<button class="cl" data-act="toast" data-m="${esc(tf("Opening {c}.",{c:t(c[0])}))}"><div class="mos">${c[2].map(i=>`<div>${cov(byId[i].art)}</div>`).join("")}</div><b>${esc(t(c[0]))}</b><span>${esc(tf("{n} projects",{n:c[1]}))}</span></button>`).join("")}</div>`;
+const VIEWS={
+legal(k){const d=LEGAL[k];const date=new Date(2026,10,30).toLocaleDateString(HL[S.lang]+"-u-nu-latn",{year:"numeric",month:"long",day:"numeric"});return `<section class="panel glass"><h1>${esc(t(d[0]))}</h1><p class="sub">${esc(t(d[1]))}</p><p style="margin-top:14px;font-size:13.5px;font-weight:600;color:var(--sec)">${esc(tf("Last updated {date}",{date}))}</p></section><section class="panel glass"><div class="rules">${d[2].map((r,i)=>`<div class="rule"><span class="nm">${i+1}</span><div><h3>${esc(t(r[0]))}</h3><p>${esc(t(r[1]))}</p></div></div>`).join("")}</div></section>`},
+nf(){return `<section class="panel glass"><div class="nf"><svg class="bigstar" viewBox="-20 -20 40 40" aria-hidden="true"><path d="${STAR}" fill="#1752D2"/></svg><span class="code">404</span><h1>${esc(t("Page not found"))}</h1><p class="sub" style="max-width:440px">${esc(t("The page you are looking for doesn’t exist or has moved."))}</p><div class="row" style="justify-content:center;margin-top:10px"><a class="btn pri" href="#home">${esc(t("Back to home"))}</a><a class="btn sec" href="#explore">${esc(t("Explore work"))}</a></div></div></section>`},
+home(){return `<section class="panel glass"><label class="search">${ic("search",22)}<span class="sr">${esc(t("Search"))}</span><input id="q" type="search" placeholder="${esc(t("Search projects, designers and developers"))}" value="${esc(S.q)}"></label><div class="tabbar"><div class="tabs" role="tablist">${["For you","Following","Recommended"].map(x=>`<button role="tab" data-act="tab" data-k="home" data-v="${x}" aria-selected="${(S.tab.home||"For you")===x}">${esc(t(x==="Following"?"FollowTab":x))}</button>`).join("")}</div><div class="tools">${sorter()}${fbtn()}</div></div>${frow()}${chips("home",["All","UI/UX","Branding","Web development","Mobile apps","Illustration","Open source","Motion"])}</section><section class="panel glass"><div class="ph" style="margin-bottom:24px"><h2>${esc(t("Recommended for you"))}</h2><button class="btn sec" data-act="toast" data-m="${esc(t("Your feed will adapt to what you appreciate."))}">${ic("plus",20,2)}${esc(t("Personalize your feed"))}</button></div><div id="grid">${gridHTML("home",HOME,6)}</div></section><section class="panel glass"><div class="ph" style="margin-bottom:22px"><h2>${esc(t("Creators to follow"))}</h2><a class="btn sec sm" href="#people">${esc(t("See all creators"))} ${ic("arrow",18,2.2)}</a></div>${S.loading?`<div class="people" role="status" aria-label="${esc(t("Loading"))}">${[0,1,2].map(()=>`<div class="skp shim"></div>`).join("")}</div>`:`<div class="people">${PEOPLE.slice(0,3).map(personCard).join("")}</div>`}</section>`},
+works(k){const d=k==="designers";const base=PR.filter(p=>p.k.includes(d?"d":"v"));const cs=d?["All","UI/UX","Branding","Typography","Illustration","Poster design","Motion"]:["All","Web","Mobile apps","Backend","Open source","Design systems","AI"];return head(d?"Designers works":"Developers works",d?"Fresh projects from Arab designers, every day.":"Real products, tools and open source from Arab developers.")+`<div style="margin-top:4px">${chips(k,cs)}</div></div><section class="panel glass"><h2 data-cnt="1" style="margin-bottom:24px">${esc(tf("{n} projects",{n:list(k,base).length}))}</h2><div id="grid">${gridHTML(k,base,9)}</div></section>`},
+explore(){return `<section class="panel glass"><div class="ph"><div><h1>${esc(t("Explore all work"))}</h1><p class="sub">${esc(t("Discover projects from designers and developers across the Arab world."))}</p></div><div class="tools">${sorter()}${fbtn()}</div></div><label class="search" style="margin:28px 0 20px">${ic("search",22)}<span class="sr">${esc(t("Search"))}</span><input id="q" type="search" placeholder="${esc(t("Search projects, designers and developers"))}" value="${esc(S.q)}"></label>${frow()}${chips("explore",["All","UI/UX","Branding","Typography","Illustration","Web","Mobile apps","Open source","AI"])}</section><section class="panel glass"><div id="grid">${gridHTML("explore",PR,9)}</div></section>`},
+people(){const c=S.chip.people||"All";const L=PEOPLE.filter(p=>c==="All"||p[4]===c);return `<section class="panel glass"><h1>${esc(t("Meet the community"))}</h1><p class="sub">${esc(t("Designers and developers worth following."))}</p><div style="margin:28px 0 0">${chips("people",["All","Design","Dev"])}</div></section><section class="panel glass">${S.loading?`<div class="people" role="status" aria-label="${esc(t("Loading"))}">${Array.from({length:9},()=>`<div class="skp shim"></div>`).join("")}</div>`:`<div class="people">${L.map(personCard).join("")}</div>`}</section>`},
+opportunities(){const c=S.chip.opps||"All";const L=JOBS.map((j,i)=>({j,id:"job"+i})).filter(({j})=>c==="All"||j[2]===c||j[3]===c||j[4]===c).map(({j,id})=>{const sv=S.jobs.has(id);return `<div class="item"><span class="co">${j[1].slice(0,2).toUpperCase()}</span><div class="main"><h3>${esc(t(j[0]))}</h3><p class="d">${esc(j[1])} · ${esc(t(j[2]))}</p><div class="tg"><span class="pill">${esc(t(j[3]))}</span><span class="pill">${esc(t(j[4]))}</span></div></div><div class="acts2"><button class="gb ${sv?"on":""}" data-act="job" data-id="${id}" aria-pressed="${sv}" aria-label="${esc(t("Save role"))}">${ic("bm",18,2)}</button><button class="btn pri sm" data-act="toast" data-m="${esc(t("The role page opens here."))}">${esc(t("View role"))}</button></div></div>`}).join("");return `<section class="panel glass"><h1>${esc(t("Open roles"))}</h1><p class="sub">${esc(t("Great teams are looking for creative minds like yours."))}</p><div style="margin:28px 0 0">${chips("opps",["All","Remote","Full-time","Freelance","Design","Development"])}</div></section><section class="panel glass">${S.loading?skRows(6,"item skr"):`<div class="list">${L}</div>`}</section>`},
+events(){return `<section class="panel glass"><h1>${esc(t("Community events"))}</h1><p class="sub">${esc(t("Talks, workshops and meetups, online and in person."))}</p></section><section class="panel glass">${S.loading?skRows(3,"item skr"):`<div class="list">${EVENTS.map((e,i)=>{const on=S.seats.has("e"+i);return `<div class="item"><div class="date"><small>${esc(t(e[0]))}</small><b>${e[1]}</b></div><div class="main"><span class="pill">${esc(t(e[2]))}</span><h3 style="margin-top:8px">${esc(t(e[3]))}</h3><p class="d">${esc(t(e[4]))}</p><p class="d" style="margin-top:6px;font-weight:600;color:var(--ink)">${esc(t(e[5]))}</p></div><button class="btn ${on?"pri":"out"}" data-act="seat" data-id="e${i}" aria-pressed="${on}">${on?ic("check",18,2.4)+esc(t("Seat saved")):esc(t("Save your seat"))}</button></div>`}).join("")}</div>`}</section>`},
+saved(){const sv=PR.filter(p=>S.saved.has(p.id));return `<section class="panel glass"><div class="ph"><div><h1>${esc(t("Saved collections"))}</h1><p class="sub">${esc(tf("{n} projects",{n:sv.length}))}</p></div><button class="btn pri" data-act="toast" data-m="${esc(t("Collection created."))}">${ic("plus",20,2.2)}${esc(t("New collection"))}</button></div></section><section class="panel glass"><h2 style="margin-bottom:22px">${esc(t("Collections"))}</h2>${collHTML()}</section><section class="panel glass"><h2 style="margin-bottom:24px">${esc(t("Your saved projects"))}</h2>${sv.length?`<div class="grid">${sv.map(card).join("")}</div>`:empty("bm","Nothing here yet","Tap the bookmark on any project to keep it here.",`<a class="btn pri" href="#explore">${esc(t("Explore work"))}</a>`)}</section>`},
+profile(){const pt=S.pt;const mine=["daylo","souq","bayt","najma","nuqta","nile"].map(i=>({...byId[i],au:S.form.name,ini:"AM"}));const lk=PR.filter(p=>S.liked.has(p.id));const body=pt==="Projects"?`<div class="grid">${mine.map(card).join("")}</div>`:pt==="Collections"?collHTML():(lk.length?`<div class="grid">${lk.map(card).join("")}</div>`:empty("heart","Nothing here yet","Projects you appreciate show up here.",`<a class="btn pri" href="#explore">${esc(t("Explore work"))}</a>`));return `<section class="panel glass"><div class="hdr-cover">${ic("img",28,1.6)}<span>${esc(t("Cover image"))}</span></div><div class="pr"><div class="big">AM</div><div class="who"><h1>${esc(S.form.name)}</h1><p style="font-weight:600;color:var(--sec);margin-top:4px">${esc(S.form.head)} · ${esc(S.form.loc)}</p><p style="color:var(--sec);margin-top:4px">${esc(S.form.bio)}</p></div><div class="tools"><button class="btn sec" data-act="share">${esc(t("Share profile"))}</button><a class="btn pri" href="#account">${esc(t("Edit profile"))}</a></div></div><div class="stats"><div><b>24</b><span>${esc(t("Projects"))}</span></div><div><b>3.2K</b><span>${esc(t("Followers"))}</span></div><div><b>180</b><span>${esc(t("Following"))}</span></div><div><b>12.4K</b><span>${esc(t("Appreciations"))}</span></div></div></section><section class="panel glass"><div class="cards3"><div class="box"><h3>${esc(t("Skills"))}</h3><div class="tg">${["UI/UX","Figma","Prototyping","Design systems","Arabic typography"].map(x=>`<span class="pill">${esc(t(x))}</span>`).join("")}</div></div><div class="box"><h3>${esc(t("Availability"))}</h3><p style="font-weight:700;display:flex;gap:10px;align-items:center"><i style="width:12px;height:12px;border-radius:50%;background:#16A34A;display:inline-block"></i>${esc(t("Open to work"))}</p><p style="color:var(--sec);margin-top:10px">${esc(t("Freelance and full-time, remote friendly."))}</p></div><div class="box"><h3>${esc(t("Links"))}</h3>${["Portfolio website","Discord server","LinkedIn"].map(x=>`<a class="lnk" href="#profile" data-act="toast" data-m="${esc(tf("{x} opens here.",{x:t(x)}))}">${esc(t(x))}${ic("arrow",18,2.2)}</a>`).join("")}</div></div></section><section class="panel glass"><div class="tabs" role="tablist">${[["Projects",24],["Collections",6],["Appreciated",lk.length||138]].map(x=>`<button role="tab" data-act="pt" data-v="${x[0]}" aria-selected="${pt===x[0]}">${esc(t(x[0]))} ${x[1]}</button>`).join("")}</div>${body}</section>`},
+account(){const sp=S.sp,F=S.form;const dirty=JSON.stringify(F)!==JSON.stringify(SAVED_FORM);const tgl=(k,a,b)=>`<div class="tr"><div><b>${esc(t(a))}</b><span>${esc(t(b))}</span></div><button class="sw" role="switch" aria-checked="${!!S.tg[k]}" aria-label="${esc(t(a))}" data-act="tg" data-k="${k}"></button></div>`;const fld=(k,l,o={})=>`<div class="fld"><label for="f_${k}">${esc(t(l))}${o.opt?`<i>(${esc(t("optional"))})</i>`:""}</label>${o.ta?`<textarea id="f_${k}" data-f="${k}">${esc(F[k])}</textarea>`:`<input id="f_${k}" data-f="${k}" value="${esc(F[k])}" ${o.type?`type="${o.type}"`:""} ${S.err&&S.err[k]?'aria-invalid="true"':""}>`}${o.h?`<p class="h">${esc(o.h)}</p>`:""}${S.err&&S.err[k]?`<p class="er">${esc(t(S.err[k]))}</p>`:""}</div>`;const foot=`<div class="fb"><span class="st" id="st">${esc(tf("Saved {time}",{time:S.saveAt}))}</span><button class="btn sec" data-act="discard" ${dirty?"":"disabled"}>${esc(t("Discard changes"))}</button><button class="btn pri" data-act="saveform" ${dirty?"":"disabled"}>${esc(t("Save changes"))}</button></div>`;
+const PN={Account:`<h2 style="margin-bottom:24px">${esc(t("Profile details"))}</h2><div class="g2">${fld("name","Display name")}${fld("user","Username",{h:"arabdesigners.com/"+F.user})}</div>${fld("email","Email",{type:"email"})}${fld("bio","Bio",{ta:1,opt:1})}${foot}<div class="dz"><div><h2 style="font-size:19px">${esc(t("Account removal"))}</h2><p style="color:var(--sec);margin-top:6px">${esc(t("This removes your 24 projects and your followers. You can’t undo it."))}</p></div><button class="btn danger" data-act="del">${esc(t("Delete account"))}</button></div>`,
+Profile:`<h2 style="margin-bottom:24px">${esc(t("Profile"))}</h2>${fld("head","Headline")}${fld("loc","Location")}${tgl("wd","Open to work","Shows an availability badge on your profile.")}${foot}`,
+Notifications:`<h2 style="margin-bottom:8px">${esc(t("Notifications"))}</h2>${tgl("nf","New followers","Tell me when someone follows my profile.")}${tgl("ap","Appreciations on my projects","Tell me when someone likes a project I published.")}${tgl("cm","Comments","Tell me when someone comments on my work.")}<div class="tr"><div><b>${esc(t("Weekly digest by email"))}</b><span>${esc(tf("Sent every Sunday to {email}.",{email:F.email}))}</span></div><button class="sw" role="switch" aria-checked="${!!S.tg.wd2}" aria-label="${esc(t("Weekly digest by email"))}" data-act="tg" data-k="wd2"></button></div>`,
+Privacy:`<h2 style="margin-bottom:8px">${esc(t("Privacy"))}</h2>${tgl("ps","Show my profile in search","People can find you by name and skills.")}${tgl("pe","Show my email on my profile","Visitors can see your email address.")}${tgl("pm","Allow messages from anyone","Turn off to hear only from people you follow.")}`,
+Appearance:`<h2 style="margin-bottom:8px">${esc(t("Appearance"))}</h2>${tgl("rm","Reduce motion","Stops the rotating shapes in the background.")}${tgl("stat","Show likes and comments on cards","Hide the counts for a calmer feed.")}`,
+Language:`<h2 style="margin-bottom:24px">${esc(t("Language"))}</h2><div class="seg" role="group" aria-label="${esc(t("Language"))}">${LANGS.map(l=>`<button data-act="lang" data-v="${l}" aria-pressed="${S.lang===l}">${LN[l]}</button>`).join("")}</div>`};
+const tabs=[["Account","users"],["Profile","img"],["Notifications","bell"],["Privacy","search"],["Appearance","slider"],["Language","grid"]];
+return `<div class="panel glass" style="padding:28px 36px"><h1 style="font-size:30px">${esc(t("Account settings"))}</h1><p class="sub">${esc(t("Manage how you appear and what you hear about."))}</p></div><div class="set"><div class="snav glass" role="tablist" aria-orientation="vertical">${tabs.map(x=>`<button role="tab" data-act="sp" data-v="${x[0]}" aria-selected="${sp===x[0]}">${ic(x[1],20)}${esc(t(x[0]))}</button>`).join("")}</div><div class="panel glass" style="margin:0">${PN[sp]}</div></div>`}};
+function shell(){const cur=V;const si=({home:"home",explore:"explore",people:"people",opportunities:"opportunities",events:"events",saved:"saved"})[cur];const nv=({home:0,designers:1,developers:2,profile:3,account:4})[cur];
+return `<header class="top glass lt"><button class="gb" id="menu" aria-label="${esc(t("Menu"))}" aria-expanded="${S.sb!=="hidden"}">${ic("menu",20)}</button><a class="brand" href="#home"><img class="logo" src="${LOGO}" alt=""><span>Arab Designers</span></a><nav class="nav" aria-label="${esc(t("Main navigation"))}">${navItems.map((n,i)=>`<a href="#${n[0]}" ${i===nv?'aria-current="page"':""}>${esc(t(n[1]))}</a>`).join("")}</nav><span class="sp"></span><button class="gb" id="theme" aria-label="${esc(t(S.theme==="dark"?"Switch to light mode":"Switch to dark mode"))}">${ic(S.theme==="dark"?"sun":"moon",20)}</button><button class="gb" id="bell" aria-label="${esc(t("Notifications"))}" aria-haspopup="true">${ic("bell",22)}<i class="dot"></i></button><button class="btn pri pub" data-act="toast" data-m="${esc(t("The publishing flow opens here."))}" aria-label="${esc(t("Publish project"))}">${ic("plus",20,2.2)}<span>${esc(t("Publish project"))}</span></button><a class="avt big" href="#profile" aria-label="${esc(t("My profile"))}">AM</a></header>
+<div class="scrim" data-act="hide"></div>
+<aside class="sb glass lt" aria-label="${esc(t("Sidebar"))}"><div class="sb-h"><span class="lab">${esc(t("Your creative space"))}</span><button class="gb sm" id="sbt" aria-label="${esc(t(S.sb==="collapsed"?"Expand sidebar":"Collapse sidebar"))}">${ic(S.sb==="collapsed"?"chr":"chl",16,2.2)}</button></div><nav>${sbItems.map(x=>`<a class="si" href="#${x[0]}" title="${esc(t(x[2]))}" ${si===x[0]?'aria-current="page"':""}>${ic(x[1],20)}<span class="txt">${esc(t(x[2]))}</span>${x[0]==="opportunities"?`<span class="badge">12</span>`:""}</a>`).join("")}</nav><div class="narrow"><div class="hr"></div><div class="lab">${esc(t("Pages"))}</div>${navItems.map(n=>`<a class="si" href="#${n[0]}"><span class="txt">${esc(t(n[1]))}</span></a>`).join("")}</div><div class="hr"></div><div class="lab">${esc(t("Your communities"))}</div>${COMM.map(c=>`<button class="si" title="${esc(t(c))}" data-act="toast" data-m="${esc(tf("{c} community opens here.",{c:t(c)}))}"><span class="hash">#</span><span class="txt">${esc(t(c))}</span></button>`).join("")}<div class="sp2"></div><div class="promo"><svg class="mini-star" viewBox="-20 -20 40 40" aria-hidden="true"><path d="M16.0,0.0 L16.0,0.4 L15.9,0.8 L15.8,1.2 L15.6,1.6 L15.4,2.0 L15.2,2.4 L14.9,2.8 L14.6,3.1 L14.2,3.4 L13.9,3.7 L14.0,4.2 L14.2,4.6 L14.3,5.0 L14.3,5.5 L14.3,5.9 L14.3,6.4 L14.3,6.8 L14.2,7.2 L14.0,7.6 L13.9,8.0 L13.6,8.3 L13.4,8.7 L13.0,9.0 L12.7,9.2 L12.3,9.5 L11.9,9.7 L11.5,9.8 L11.1,10.0 L10.6,10.1 L10.2,10.2 L10.1,10.6 L10.0,11.1 L9.8,11.5 L9.7,11.9 L9.5,12.3 L9.2,12.7 L9.0,13.0 L8.7,13.4 L8.3,13.6 L8.0,13.9 L7.6,14.0 L7.2,14.2 L6.8,14.3 L6.4,14.3 L5.9,14.3 L5.5,14.3 L5.0,14.3 L4.6,14.2 L4.2,14.0 L3.7,13.9 L3.4,14.2 L3.1,14.6 L2.8,14.9 L2.4,15.2 L2.0,15.4 L1.6,15.6 L1.2,15.8 L0.8,15.9 L0.4,16.0 L0.0,16.0 L-0.4,16.0 L-0.8,15.9 L-1.2,15.8 L-1.6,15.6 L-2.0,15.4 L-2.4,15.2 L-2.8,14.9 L-3.1,14.6 L-3.4,14.2 L-3.7,13.9 L-4.2,14.0 L-4.6,14.2 L-5.0,14.3 L-5.5,14.3 L-5.9,14.3 L-6.4,14.3 L-6.8,14.3 L-7.2,14.2 L-7.6,14.0 L-8.0,13.9 L-8.3,13.6 L-8.7,13.4 L-9.0,13.0 L-9.2,12.7 L-9.5,12.3 L-9.7,11.9 L-9.8,11.5 L-10.0,11.1 L-10.1,10.6 L-10.2,10.2 L-10.6,10.1 L-11.1,10.0 L-11.5,9.8 L-11.9,9.7 L-12.3,9.5 L-12.7,9.2 L-13.0,9.0 L-13.4,8.7 L-13.6,8.3 L-13.9,8.0 L-14.0,7.6 L-14.2,7.2 L-14.3,6.8 L-14.3,6.4 L-14.3,5.9 L-14.3,5.5 L-14.3,5.0 L-14.2,4.6 L-14.0,4.2 L-13.9,3.7 L-14.2,3.4 L-14.6,3.1 L-14.9,2.8 L-15.2,2.4 L-15.4,2.0 L-15.6,1.6 L-15.8,1.2 L-15.9,0.8 L-16.0,0.4 L-16.0,0.0 L-16.0,-0.4 L-15.9,-0.8 L-15.8,-1.2 L-15.6,-1.6 L-15.4,-2.0 L-15.2,-2.4 L-14.9,-2.8 L-14.6,-3.1 L-14.2,-3.4 L-13.9,-3.7 L-14.0,-4.2 L-14.2,-4.6 L-14.3,-5.0 L-14.3,-5.5 L-14.3,-5.9 L-14.3,-6.4 L-14.3,-6.8 L-14.2,-7.2 L-14.0,-7.6 L-13.9,-8.0 L-13.6,-8.3 L-13.4,-8.7 L-13.0,-9.0 L-12.7,-9.2 L-12.3,-9.5 L-11.9,-9.7 L-11.5,-9.8 L-11.1,-10.0 L-10.6,-10.1 L-10.2,-10.2 L-10.1,-10.6 L-10.0,-11.1 L-9.8,-11.5 L-9.7,-11.9 L-9.5,-12.3 L-9.2,-12.7 L-9.0,-13.0 L-8.7,-13.4 L-8.3,-13.6 L-8.0,-13.9 L-7.6,-14.0 L-7.2,-14.2 L-6.8,-14.3 L-6.4,-14.3 L-5.9,-14.3 L-5.5,-14.3 L-5.0,-14.3 L-4.6,-14.2 L-4.2,-14.0 L-3.7,-13.9 L-3.4,-14.2 L-3.1,-14.6 L-2.8,-14.9 L-2.4,-15.2 L-2.0,-15.4 L-1.6,-15.6 L-1.2,-15.8 L-0.8,-15.9 L-0.4,-16.0 L-0.0,-16.0 L0.4,-16.0 L0.8,-15.9 L1.2,-15.8 L1.6,-15.6 L2.0,-15.4 L2.4,-15.2 L2.8,-14.9 L3.1,-14.6 L3.4,-14.2 L3.7,-13.9 L4.2,-14.0 L4.6,-14.2 L5.0,-14.3 L5.5,-14.3 L5.9,-14.3 L6.4,-14.3 L6.8,-14.3 L7.2,-14.2 L7.6,-14.0 L8.0,-13.9 L8.3,-13.6 L8.7,-13.4 L9.0,-13.0 L9.2,-12.7 L9.5,-12.3 L9.7,-11.9 L9.8,-11.5 L10.0,-11.1 L10.1,-10.6 L10.2,-10.2 L10.6,-10.1 L11.1,-10.0 L11.5,-9.8 L11.9,-9.7 L12.3,-9.5 L12.7,-9.2 L13.0,-9.0 L13.4,-8.7 L13.6,-8.3 L13.9,-8.0 L14.0,-7.6 L14.2,-7.2 L14.3,-6.8 L14.3,-6.4 L14.3,-5.9 L14.3,-5.5 L14.3,-5.0 L14.2,-4.6 L14.0,-4.2 L13.9,-3.7 L14.2,-3.4 L14.6,-3.1 L14.9,-2.8 L15.2,-2.4 L15.4,-2.0 L15.6,-1.6 L15.8,-1.2 L15.9,-0.8 L16.0,-0.4Z" fill="#1752D2"/></svg><b>${esc(t("Better, together."))}</b><span>${esc(t("A space for Arab creativity to connect and grow."))}</span><a href="#home" data-act="toast" data-m="${esc(t("Our story opens here."))}">${esc(t("About the community"))}${ic("arrow",16,2.2)}</a></div><div class="sb-f">${LANGS.map((l,i)=>(i?`<span aria-hidden="true">/</span>`:"")+`<button data-act="lang" data-v="${l}" aria-pressed="${S.lang===l}">${LN[l]}</button>`).join("")}</div></aside><main id="view" tabindex="-1"></main>`}
+function footerHTML(){const L=(h,k)=>`<a href="#${h}">${esc(t(k))}</a>`;return `<footer class="panel glass ft"><div class="cols"><div><div class="bd"><img class="logo" src="${LOGO}" alt="">Arab Designers</div><p class="tg">${esc(t("A space for Arab creativity to connect and grow."))}</p></div><div><h4>${esc(t("Platform"))}</h4>${L("explore","Explore work")}${L("people","Designers")}${L("opportunities","Opportunities")}${L("events","Events")}</div><div><h4>${esc(t("Community"))}</h4>${L("guidelines","Community guidelines")}<button class="lk" data-act="toast" data-m="${esc(t("Our story opens here."))}">${esc(t("About the community"))}</button><button class="lk" data-act="toast" data-m="${esc(t("The reporting form opens here."))}">${esc(t("Report content"))}</button></div><div><h4>${esc(t("Legal"))}</h4>${L("terms","Terms of service")}${L("privacy","Privacy policy")}${L("cookies","Cookie policy")}</div></div><p class="cp">${esc(t("© 2026 Arab Designers. Creativity connects us."))}</p></footer>`}
+function cookieHTML(){if(S.cookie)return "";return `<div class="cookie glass" role="region" aria-label="${esc(t("Cookies"))}"><p>${esc(t("We use cookies to keep Arab Designers working and to understand how it is used."))}</p><div class="row"><button class="btn pri sm" data-act="ck" data-v="all">${esc(t("Accept all"))}</button><button class="btn sec sm" data-act="ck" data-v="essential">${esc(t("Essential only"))}</button><a href="#cookies">${esc(t("Cookie policy"))}</a></div></div>`}
+function fk(el){if(!el||el===document.body)return null;if(el.id)return "#"+el.id;const d=el.dataset||{};if(!d.act)return null;let s=`[data-act="${d.act}"]`;if(d.id)s+=`[data-id="${d.id}"]`;if(d.k)s+=`[data-k="${d.k}"]`;if(d.v)s+=`[data-v="${d.v}"]`;if(d.n)s+=`[data-n="${CSS.escape(d.n)}"]`;return s}
+function render(keep){const y=scrollY;const f=keep?fk(document.activeElement):null;document.documentElement.lang=HL[S.lang];document.body.dataset.sb=S.sb;document.body.classList.toggle("rm",S.rm);document.body.classList.toggle("nostats",!S.stat);$("#app").innerHTML=shell();$("#view").innerHTML=(V==="designers"||V==="developers"?VIEWS.works(V):LEGAL[V]?VIEWS.legal(V):V==="nf"?VIEWS.nf():VIEWS[V]())+footerHTML();$("#view").setAttribute("aria-busy",S.loading?"true":"false");$("#app").insertAdjacentHTML("beforeend",cookieHTML());document.title=t(TOPIC[V]||"Home")+" · Arab Designers";if(keep)scrollTo(0,y);if(f){try{const n=$(f);n&&n.focus({preventScroll:true})}catch(e){}}}
+function partial(){const g=$("#grid");if(!g)return render(true);const k=V==="designers"||V==="developers"?V:V==="explore"?"explore":"home";const base=k==="home"?HOME:k==="designers"?PR.filter(p=>p.k.includes("d")):k==="developers"?PR.filter(p=>p.k.includes("v")):PR;g.innerHTML=gridHTML(k,base,k==="home"?6:9);const h=$("#view h2[data-cnt]");if(h)h.textContent=tf("{n} projects",{n:list(k,base).length})}
+let loadTok=0;
+function route(){const h=(location.hash||"#home").slice(1).split("/")[0];V=!h||h.startsWith("comment-")?"home":KNOWN.includes(h)?h:"nf";if(innerWidth<=900&&S.sb!=="hidden")S.sb="hidden";const tok=++loadTok;if(SKV.includes(V)){S.loading=true;render();scrollTo(0,0);setTimeout(()=>{if(tok===loadTok){S.loading=false;render(true)}},420)}else{S.loading=false;render();scrollTo(0,0)}}
+let tt;function toast(m){const e=$("#toast");e.textContent=m;e.classList.add("show");clearTimeout(tt);tt=setTimeout(()=>e.classList.remove("show"),2600)}
+function setSb(v){S.sb=v;persist();render(true)}
+document.addEventListener("click",e=>{
+ const b=e.target.closest("[data-act],#menu,#sbt,#bell,#theme");if(!b){const pp=$(".pop");if(pp&&!e.target.closest(".pop"))pp.remove();return}
+ const a=b.dataset.act,id=b.dataset.id,k=b.dataset.k,v=b.dataset.v;
+ if(b.id==="menu"){const narrow=innerWidth<=900;setSb(narrow?(S.sb==="expanded"?"hidden":"expanded"):(S.sb==="hidden"?"expanded":"hidden"));return}
+ if(b.id==="theme"){setTheme(S.theme==="dark"?"light":"dark");return}
+ if(b.id==="sbt"){setSb(S.sb==="collapsed"?"expanded":"collapsed");return}
+ if(b.id==="bell"){const o=$(".pop");if(o){o.remove();return}document.body.insertAdjacentHTML("beforeend",`<div class="pop glass" role="dialog" aria-label="${esc(t("Notifications"))}"><h3>${esc(t("Notifications"))}</h3><div class="n"><span class="avt">LH</span><div>${esc(tf("{n} started following you.",{n:"Lina Haddad"}))}<br><small>${esc(t("2 min ago"))}</small></div></div><div class="n"><span class="avt">OM</span><div>${esc(tf("{n} appreciated {p}.",{n:"Omar Al Masri",p:"Daylo"}))}<br><small>${esc(t("1 hour ago"))}</small></div></div><div class="n"><span class="avt">DS</span><div>${esc(tf("{n} commented on {p}.",{n:"Dina Samir",p:"Souq Admin"}))}<br><small>${esc(t("Yesterday"))}</small></div></div></div>`);e.stopPropagation();return}
+ if(a==="hide"){setSb("hidden");return}
+ if(a==="ck"){S.cookie=v;LS.set("ck",v);render(true);toast(t("Preferences saved"));return}
+ if(a==="save"||a==="like"){const set=a==="save"?S.saved:S.liked;const on=!set.has(id);on?set.add(id):set.delete(id);persist();if(V==="saved"||V==="profile")render(true);else{partial();const nb=$(`[data-act="${a}"][data-id="${id}"]`);nb&&nb.focus({preventScroll:true})}if(a==="save")toast(t(on?"Saved to your collection":"Removed from your collection"));return}
+ if(a==="chip"){S.chip[k]=v;S.limit[k]=0;if(k==="people"||k==="opps")render(true);else{$$(`[data-act=chip][data-k="${k}"]`).forEach(c=>c.setAttribute("aria-pressed",c.dataset.v===v));partial()}return}
+ if(a==="tab"){S.tab[k]=v;S.limit[k]=0;render(true);return}
+ if(a==="more"){const n=+b.dataset.n;S.limit[k]=(S.limit[k]||n)+(k==="home"?99:9);partial();return}
+ if(a==="clear"){S.chip[k]="All";S.q="";S.tab[k]="";S.limit[k]=0;S.flt.liked=S.flt.saved=false;render(true);return}
+ if(a==="flt"){S.flt.open=!S.flt.open;render(true);return}
+ if(a==="fl"){S.flt[v]=!S.flt[v];render(true);return}
+ if(a==="follow"){const n=b.dataset.n;S.follow.has(n)?S.follow.delete(n):S.follow.add(n);persist();render(true);toast(tf(S.follow.has(n)?"You follow {n}":"Unfollowed {n}",{n}));return}
+ if(a==="seat"){S.seats.has(id)?S.seats.delete(id):S.seats.add(id);persist();render(true);toast(t(S.seats.has(id)?"Your seat is saved":"Seat released"));return}
+ if(a==="job"){S.jobs.has(id)?S.jobs.delete(id):S.jobs.add(id);persist();render(true);return}
+ if(a==="pt"){S.pt=v;render(true);return}
+ if(a==="sp"){S.sp=v;S.err=null;render(true);return}
+ if(a==="toast"){toast(b.dataset.m);return}
+ if(a==="share"){const ok=()=>toast(t("Link copied")),no=()=>toast(t("Copy the address bar to share"));try{navigator.clipboard.writeText(location.href.split("#")[0]+"#profile").then(ok,no)}catch(x){no()}return}
+ if(a==="lang"){setLang(v);return}
+ if(a==="tg"){S.tg[k]=!S.tg[k];if(k==="rm")S.rm=S.tg.rm;if(k==="stat")S.stat=S.tg.stat;persist();render(true);return}
+ if(a==="discard"){S.form={...SAVED_FORM};S.err=null;render(true);return}
+ if(a==="saveform"){const er={};if(!S.form.name.trim())er.name="Enter your display name.";if(!/^\S+@\S+\.\S+$/.test(S.form.email))er.email="Enter a valid email address, like name@example.com.";if(!/^[a-z0-9-]{3,}$/.test(S.form.user))er.user="Use at least 3 letters, numbers or hyphens.";if(Object.keys(er).length){S.err=er;render(true);const f=$("[aria-invalid=true]");f&&f.focus();return}S.err=null;SAVED_FORM={...S.form};const d=new Date();S.saveAt=String(d.getHours()).padStart(2,"0")+":"+String(d.getMinutes()).padStart(2,"0");render(true);toast(t("Changes saved"));return}
+ if(a==="del"){const d=$("#dlg");d.innerHTML=`<h3 id="dt">${esc(t("Delete your account?"))}</h3><p>${esc(t("This removes your 24 projects and your followers. You can’t undo it. This is a demo, so nothing is deleted."))}</p><div class="fb"><button class="btn sec" id="dk">${esc(t("Keep account"))}</button><button class="btn danger" id="dd">${esc(t("Delete account"))}</button></div>`;d.showModal();$("#dk").onclick=()=>d.close();$("#dd").onclick=()=>{d.close();toast(t("Demo only: your account is safe"))};return}
+});
+document.addEventListener("input",e=>{const el=e.target;if(el.id==="q"){S.q=el.value;partial();return}if(el.dataset.f){S.form[el.dataset.f]=el.value;const dirty=JSON.stringify(S.form)!==JSON.stringify(SAVED_FORM);$$("[data-act=discard],[data-act=saveform]").forEach(x=>x.disabled=!dirty)}});
+document.addEventListener("change",e=>{if(e.target.id==="sort"){S.sort=e.target.value;partial()}});
+document.addEventListener("keydown",e=>{if(e.key==="Escape"){const p=$(".pop");if(p)p.remove();else if(innerWidth<=900&&S.sb==="expanded")setSb("hidden")}});
+addEventListener("hashchange",route);
+if(innerWidth<=900)S.sb="hidden";
+route();
+</script>
+</body>
+</html>
